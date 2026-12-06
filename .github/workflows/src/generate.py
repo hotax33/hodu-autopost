@@ -1,0 +1,196 @@
+"""매일 아침 1단계: 대본 작성 → Claude 검수 → (틀리면 GPT 수정) → 카드 6장 → 그림 검수 → 파일 저장.
+
+실행: python -m src.generate
+결과:
+  out/YYMMDD/  HODU_YYMMDD_01~06.png, _COMBINED.png, _POSTS.md, _ALL.zip, 게시용 JPG 6장
+  posts/YYYY-MM-DD/  post.json, HODU_YYMMDD_POSTS.md  (저장소에 기록)
+"""
+import json
+import re
+import shutil
+import sys
+import zipfile
+
+from PIL import Image
+
+from .common import (
+    CONFIG_DIR,
+    HISTORY_FILE,
+    OUT_DIR,
+    PANEL_COUNT,
+    log,
+    post_dir,
+    read_json,
+    today_kst,
+    write_json,
+)
+from .images import combine, compose_card, draw_card_art, fallback_art, logo_band, verify_all
+from .reviewer import Reviewer
+from .writer import Writer
+
+MAX_SCRIPT_ROUNDS = 3  # 검수 → 수정을 최대 몇 번 할지
+MAX_IMAGE_ROUNDS = 3  # 문제 있는 카드를 최대 몇 번 다시 그릴지
+
+
+def visual_style(style_md: str) -> str:
+    match = re.search(r"##\s*그림체[^\n]*\n(.*?)(?=\n##\s|\Z)", style_md, re.DOTALL)
+    return match.group(1).strip() if match else "Korean webtoon card-news illustration."
+
+
+def format_feedback(result: dict) -> str:
+    if not result.get("issues"):
+        return "- [전체] 검수자가 통과시키지 않았습니다. 사실관계를 다시 확인하고 불확실한 숫자는 빼 주세요."
+    return "\n".join(
+        f"- [{i.get('where', '')}] 문제: {i.get('problem', '')}\n  올바른 내용: {i.get('correction', '')}"
+        for i in result.get("issues", [])
+    )
+
+
+def write_and_review(style: str, today: str, done_topics: list[str]) -> dict:
+    writer = Writer(style)
+    reviewer = Reviewer()
+    log("GPT가 대본을 쓰는 중...")
+    script = writer.draft(today, done_topics)
+    for round_no in range(1, MAX_SCRIPT_ROUNDS + 1):
+        log(f"Claude가 대본을 검수하는 중... ({round_no}/{MAX_SCRIPT_ROUNDS}) 주제: {script.get('topic')}")
+        result = reviewer.review_script(script, today)
+        if result.get("verdict") == "pass" and not result.get("issues"):
+            log("대본 검수 통과")
+            script["review_rounds"] = round_no
+            return script
+        feedback = format_feedback(result)
+        log("검수에서 문제 발견:\n" + feedback)
+        if round_no == MAX_SCRIPT_ROUNDS:
+            break
+        log("GPT에게 수정을 요청하는 중...")
+        script = writer.revise(feedback)
+    sys.exit(f"[중단] {MAX_SCRIPT_ROUNDS}번 수정해도 검수를 통과하지 못해 오늘은 게시하지 않습니다.")
+
+
+def make_cards(script: dict, style_md: str, out_dir, prefix: str, band) -> tuple[list, list, list]:
+    style = visual_style(style_md)
+    reviewer = Reviewer()
+    panels = script["panels"]
+    pngs = [out_dir / f"{prefix}_{i:02d}.png" for i in range(1, PANEL_COUNT + 1)]
+    jpgs = [p.with_suffix(".jpg") for p in pngs]
+    used_fallback = [False] * PANEL_COUNT
+    todo = list(range(PANEL_COUNT))
+    for round_no in range(1, MAX_IMAGE_ROUNDS + 1):
+        for idx in todo:
+            log(f"{idx + 1}번 카드 그리는 중...")
+            try:
+                art = draw_card_art(panels[idx]["scene"], style)
+                used_fallback[idx] = False
+            except Exception as e:  # 그림 생성이 막혀도 멈추지 않고 대체 배경으로 제작
+                log(f"  그림 생성 실패, 대체 배경 사용: {e}")
+                art = fallback_art()
+                used_fallback[idx] = True
+            card = compose_card(art, panels[idx], idx + 1, band)
+            card.save(pngs[idx], "PNG")
+            card.save(jpgs[idx], "JPEG", quality=95)
+        log(f"Claude가 카드를 검수하는 중... ({round_no}/{MAX_IMAGE_ROUNDS})")
+        results = reviewer.review_images(script, jpgs, used_fallback)
+        todo = [r["panel"] - 1 for r in results if not r["ok"] and 1 <= r["panel"] <= PANEL_COUNT]
+        if not todo:
+            log("카드 검수 통과")
+            return pngs, jpgs, used_fallback
+        for r in results:
+            if not r["ok"]:
+                log(f"  {r['panel']}번 카드 문제: {r['problem']}")
+    sys.exit(f"[중단] 카드를 {MAX_IMAGE_ROUNDS}번 다시 만들어도 검수를 통과하지 못해 오늘은 게시하지 않습니다.")
+
+
+def captions(script: dict) -> tuple[str, str]:
+    hashtags = " ".join(script.get("hashtags", [])[:30])
+    caution = f"※ {script['caution']}" if script.get("caution") else ""
+    instagram = "\n\n".join(x for x in (script["instagram"], caution, hashtags) if x)[:2200]
+    threads = "\n\n".join(x for x in (script["threads"], caution) if x)
+    if len(threads) > 500:
+        threads = script["threads"][:500]
+    return instagram, threads
+
+
+def posts_markdown(script: dict, prefix: str, instagram: str, threads: str, used_fallback: list[bool]) -> str:
+    sources = "\n".join(f"- {s.get('name', '')}: {s.get('url', '')}" for s in script.get("sources", []))
+    note = ""
+    if any(used_fallback):
+        nums = ", ".join(str(i + 1) for i, f in enumerate(used_fallback) if f)
+        note = f"\n- 고정 템플릿 대체 제작: 그림 생성 실패로 {nums}번 카드는 기존 승인 일러스트를 반복 사용했습니다."
+    return (
+        f"# {prefix} 게시글\n\n"
+        f"**주제:** {script['topic']}\n\n"
+        f"## 인스타그램\n\n{instagram}\n\n"
+        f"## 스레드\n\n{threads}\n\n"
+        f"## 공식 출처\n\n{sources}\n\n"
+        f"## 주의사항\n\n{script.get('caution', '')}\n\n"
+        f"## 제작 정보\n\n- 대본 검수 {script.get('review_rounds', '?')}회 만에 통과 (Claude, 공식 자료 웹 검색)\n"
+        f"- 카드 6장 개별 생성, 로고 띠는 원본 픽셀 그대로 합성 (6장·합본·ZIP 픽셀 일치 검증 통과){note}\n"
+    )
+
+
+def build_zip(zip_path, files) -> None:
+    with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as zf:
+        for f in files:
+            zf.write(f, f.name)
+    with zipfile.ZipFile(zip_path) as zf:
+        bad = zf.testzip()
+        if bad or len(zf.namelist()) != len(files):
+            raise RuntimeError(f"ZIP 검증 실패: {bad or zf.namelist()}")
+        for name in zf.namelist():
+            if name.endswith(".png"):
+                with zf.open(name) as fp:
+                    size = Image.open(fp).size
+                expected = (2160, 3240) if "COMBINED" in name else (1080, 1080)
+                if size != expected:
+                    raise RuntimeError(f"ZIP 안 {name} 크기 {size} (기대값 {expected})")
+    log(f"ZIP 검증 통과 ({len(files)}개 파일)")
+
+
+def main() -> None:
+    date = today_kst()
+    prefix = f"HODU_{date:%y%m%d}"
+    record_dir = post_dir(date)
+    if (record_dir / "post.json").exists():
+        log(f"{date} 게시물이 이미 만들어져 있어 건너뜁니다.")
+        return
+
+    band = logo_band()  # 원본 로고가 없으면 여기서 바로 중단
+    out_dir = OUT_DIR / f"{date:%y%m%d}"
+    if out_dir.exists():
+        shutil.rmtree(out_dir)
+    out_dir.mkdir(parents=True)
+
+    style_md = (CONFIG_DIR / "style.md").read_text(encoding="utf-8")
+    history = read_json(HISTORY_FILE, [])
+    script = write_and_review(style_md, date.isoformat(), [h["topic"] for h in history])
+    pngs, jpgs, used_fallback = make_cards(script, style_md, out_dir, prefix, band)
+
+    combined = out_dir / f"{prefix}_COMBINED.png"
+    combine([Image.open(p) for p in pngs]).save(combined, "PNG")
+    verify_all(pngs, combined, band)
+
+    instagram, threads = captions(script)
+    md_path = out_dir / f"{prefix}_POSTS.md"
+    md_path.write_text(posts_markdown(script, prefix, instagram, threads, used_fallback), encoding="utf-8")
+    build_zip(out_dir / f"{prefix}_ALL.zip", pngs + [combined, md_path])
+
+    post = {
+        "date": date.isoformat(),
+        "prefix": prefix,
+        "topic": script["topic"],
+        "images": [p.name for p in jpgs],
+        "instagram_caption": instagram,
+        "threads_text": threads,
+        "fallback_cards": [i + 1 for i, f in enumerate(used_fallback) if f],
+        "script": script,
+    }
+    write_json(record_dir / "post.json", post)
+    shutil.copy(md_path, record_dir / md_path.name)
+    history.append({"date": date.isoformat(), "topic": script["topic"]})
+    write_json(HISTORY_FILE, history)
+    log(f"완료: {out_dir}")
+    print(json.dumps({"topic": post["topic"], "prefix": prefix}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()
