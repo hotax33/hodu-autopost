@@ -1,0 +1,37 @@
+name: 쓰레드 토큰 자동 연장
+
+on:
+  schedule:
+    # 매주 월요일 한국 시간 03:00 (쓰레드 토큰은 60일 만료라 주 1회 연장)
+    - cron: "0 18 * * 0"
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      - name: 토큰 연장
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: |
+          python -m src.refresh_threads_token "$RUNNER_TEMP/new_token.txt"
+          echo "::add-mask::$(cat "$RUNNER_TEMP/new_token.txt")"
+
+      - name: 새 토큰을 GitHub Secret에 저장
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning::GH_PAT가 없어 새 토큰을 저장하지 못했습니다. 안내서의 'GH_PAT 만들기'를 참고하세요."
+            exit 1
+          fi
+          gh secret set THREADS_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY" < "$RUNNER_TEMP/new_token.txt"
+          rm -f "$RUNNER_TEMP/new_token.txt"
