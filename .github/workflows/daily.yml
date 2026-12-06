@@ -1,0 +1,91 @@
+name: 세금툰 매일 게시
+
+on:
+  schedule:
+    # 매일 한국 시간 07:10에 시작 (UTC 22:10). 만들기를 마치고 08:00에 게시합니다.
+    # GitHub 예약 실행은 몇 분~수십 분 늦게 시작될 수 있어 여유를 둡니다.
+    - cron: "10 22 * * *"
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "실제로 인스타·쓰레드에 게시할까요? (끄면 만들기만 하고 게시 안 함)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-post
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 한글 글꼴 설치
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-nanum
+
+      - name: 패키지 설치
+        run: pip install -r requirements.txt
+
+      - name: 1단계 - 대본 작성, 검수, 그림 생성
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_TEXT_MODEL: ${{ vars.OPENAI_TEXT_MODEL }}
+          OPENAI_IMAGE_MODEL: ${{ vars.OPENAI_IMAGE_MODEL }}
+        run: python -m src.generate
+
+      - name: 완성 파일 보관 (PNG 6장, 합본, 게시글 MD, ZIP)
+        if: ${{ hashFiles('out/**/*.zip') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: HODU-${{ github.run_id }}
+          path: out/*/HODU_*
+          retention-days: 90
+
+      - name: 게시용 이미지를 media 브랜치에 올리기 (매일 덮어씀)
+        if: ${{ hashFiles('out/**/*.jpg') != '' }}
+        run: |
+          mkdir "$RUNNER_TEMP/media"
+          cp out/*/HODU_*.jpg "$RUNNER_TEMP/media/"
+          cd "$RUNNER_TEMP/media"
+          git init -q -b media
+          git config user.name "hodu-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -q -m "media $(TZ=Asia/Seoul date +%F)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" media
+
+      - name: 기록 저장 (대본, 게시글, 다룬 주제)
+        run: |
+          git config user.name "hodu-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add posts data
+          git commit -m "게시물 생성 $(TZ=Asia/Seoul date +%F)" || echo "변경 없음"
+          git pull --rebase
+          git push
+
+      - name: 2단계 - 인스타그램·쓰레드 게시
+        if: ${{ github.event_name == 'schedule' || inputs.publish }}
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          POST_TIME: ${{ vars.POST_TIME }}
+          SKIP_WAIT: ${{ github.event_name == 'workflow_dispatch' }}
+        run: python -m src.publish
+
+      - name: 게시 기록 저장
+        if: ${{ always() }}
+        run: |
+          git add posts || true
+          git commit -m "게시 기록 $(TZ=Asia/Seoul date +%F)" || echo "변경 없음"
+          git pull --rebase && git push || true
