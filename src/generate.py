@@ -25,7 +25,7 @@ from .common import (
     today_kst,
     write_json,
 )
-from .images import combine, compose_card, draw_card_art, fallback_art, logo_band, verify_all
+from .images import combine, compose_card, draw_full_card, fallback_art, finish_ai_card, logo_band, verify_all
 from .reviewer import Reviewer
 from .writer import Writer
 
@@ -96,30 +96,53 @@ def make_cards(script: dict, style_md: str, out_dir, prefix: str, band) -> tuple
     pngs = [out_dir / f"{prefix}_{i:02d}.png" for i in range(1, PANEL_COUNT + 1)]
     jpgs = [p.with_suffix(".jpg") for p in pngs]
     used_fallback = [False] * PANEL_COUNT
+    problems = [""] * PANEL_COUNT
     todo = list(range(PANEL_COUNT))
+
+    def save(idx, card):
+        card.save(pngs[idx], "PNG")
+        card.save(jpgs[idx], "JPEG", quality=95)
+
+    def use_template(idx):
+        # 글자를 프로그램이 넣는 고정 템플릿: 글자는 항상 정확하지만 그림은 반복
+        save(idx, compose_card(fallback_art(), panels[idx], idx + 1, band))
+        used_fallback[idx] = True
+
     for round_no in range(1, MAX_IMAGE_ROUNDS + 1):
         for idx in todo:
-            log(f"{idx + 1}번 카드 그리는 중...")
+            log(f"{idx + 1}번 카드 그리는 중... ({round_no}회차)")
             try:
-                art = draw_card_art(panels[idx]["scene"], style)
+                art = draw_full_card(panels[idx], idx + 1, style, PANEL_COUNT, problems[idx])
+                save(idx, finish_ai_card(art, band))
                 used_fallback[idx] = False
-            except Exception as e:  # 그림 생성이 막혀도 멈추지 않고 대체 배경으로 제작
-                log(f"  그림 생성 실패, 대체 배경 사용: {e}")
-                art = fallback_art()
-                used_fallback[idx] = True
-            card = compose_card(art, panels[idx], idx + 1, band)
-            card.save(pngs[idx], "PNG")
-            card.save(jpgs[idx], "JPEG", quality=95)
+            except Exception as e:  # 그림 생성이 막혀도 멈추지 않고 고정 템플릿으로 제작
+                log(f"  그림 생성 실패, 고정 템플릿 사용: {e}")
+                use_template(idx)
         log(f"Claude가 카드를 검수하는 중... ({round_no}/{MAX_IMAGE_ROUNDS})")
         results = reviewer.review_images(script, jpgs, used_fallback)
-        todo = [r["panel"] - 1 for r in results if not r["ok"] and 1 <= r["panel"] <= PANEL_COUNT]
-        if not todo:
+        failed = {r["panel"] - 1: r["problem"] for r in results if not r["ok"] and 1 <= r["panel"] <= PANEL_COUNT}
+        for idx, prob in failed.items():
+            log(f"  {idx + 1}번 카드 문제: {prob}")
+            problems[idx] = prob
+        # 템플릿 카드는 다시 그려도 같으므로, AI 카드만 다시 그린다
+        todo = [i for i in failed if not used_fallback[i]]
+        if not failed:
             log("카드 검수 통과")
             return pngs, jpgs, used_fallback
-        for r in results:
-            if not r["ok"]:
-                log(f"  {r['panel']}번 카드 문제: {r['problem']}")
-    sys.exit(f"[중단] 카드를 {MAX_IMAGE_ROUNDS}번 다시 만들어도 검수를 통과하지 못해 오늘은 게시하지 않습니다.")
+        if not todo:
+            break
+    # 끝까지 글자·그림 문제가 남은 카드는 글자가 정확한 고정 템플릿으로 바꾼다
+    for idx in todo:
+        log(f"{idx + 1}번 카드는 {MAX_IMAGE_ROUNDS}번 그려도 통과하지 못해 고정 템플릿으로 바꿉니다.")
+        use_template(idx)
+    log("Claude가 바꾼 카드를 다시 검수하는 중...")
+    results = reviewer.review_images(script, jpgs, used_fallback)
+    bad = [r for r in results if not r["ok"]]
+    if bad:
+        for r in bad:
+            log(f"  {r['panel']}번 카드 문제: {r['problem']}")
+        sys.exit("[중단] 카드 검수를 통과하지 못해 오늘은 게시하지 않습니다.")
+    return pngs, jpgs, used_fallback
 
 
 def captions(script: dict) -> tuple[str, str]:
@@ -137,7 +160,7 @@ def posts_markdown(script: dict, prefix: str, instagram: str, threads: str, used
     note = ""
     if any(used_fallback):
         nums = ", ".join(str(i + 1) for i, f in enumerate(used_fallback) if f)
-        note = f"\n- 고정 템플릿 대체 제작: 그림 생성 실패로 {nums}번 카드는 기존 승인 일러스트를 반복 사용했습니다."
+        note = f"\n- 고정 템플릿 대체 제작: 그림 생성 실패 또는 글자 오류로 {nums}번 카드는 기존 승인 일러스트와 프로그램 글자로 만들었습니다."
     return (
         f"# {prefix} 게시글\n\n"
         f"**주제:** {script['topic']}\n\n"

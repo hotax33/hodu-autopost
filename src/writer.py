@@ -14,10 +14,11 @@ FORMAT_GUIDE = f"""
   "title": "게시물 제목",
   "panels": [
     {{
-      "scene": "이 카드의 그림 묘사 (영어). 안경 쓴 세무사와 호두 캐릭터의 행동, 표정, 배경, 구도. 카드마다 구도를 다르게. 글자는 묘사하지 말 것.",
+      "design": "이 카드의 디자인 구성 (영어). 예: 'headline inside a big cloud-shaped thought bubble', 'two-column table: green label pills on the left, yellow value pills on the right', 'checklist with green check icons', 'red explosion-burst headline with a yellow warning box', 'speech bubble from the accountant'. 6장이 서로 다른 구성이 되게.",
+      "scene": "이 카드의 그림 묘사 (영어). 안경 쓴 세무사와 호두 캐릭터의 행동, 표정, 소품(세금 주제와 관련된 물건). 카드마다 다르게.",
       "title": "카드 제목 (한국어, 12자 안팎, 짧고 강하게)",
-      "accent": "제목 띠 색: green(기본), blue(질문·계산), red(주의·변경) 중 하나",
-      "lines": ["본문 1~3줄 (한 줄 15자 안팎)", "가장 중요한 한 줄은 **양쪽을 별표 두 개로** 감싸면 노란 띠로 강조"]
+      "accent": "제목 색: green(기본), blue(질문·계산), red(주의·변경) 중 하나",
+      "lines": ["본문 1~4줄 (한 줄 14자 안팎, 표라면 '공제율: 15%'처럼)", "가장 중요한 한 줄은 **양쪽을 별표 두 개로** 감싸면 노란 띠로 강조"]
     }}
   ],
   "instagram": "인스타그램 본문 (한국어 3~5문장)",
@@ -28,6 +29,8 @@ FORMAT_GUIDE = f"""
   "facts": ["카드에 쓴 숫자·기한·조건 같은 사실 하나하나와 그 근거(법령 조문, 국세청 안내 등)"]
 }}
 panels는 정확히 {PANEL_COUNT}개여야 합니다. hashtags는 10~20개.
+카드 글자는 그림 AI가 그대로 그리므로, 카드 한 장의 글자(제목+본문)는 모두 합쳐 50자 안팎으로 짧게 쓰세요.
+1번은 주제를 던지는 질문형 표지, 마지막 장은 체크리스트 정리처럼 흐름이 있게 구성하세요.
 """
 
 

@@ -130,6 +130,69 @@ def draw_card_art(scene: str, visual_style: str) -> Image.Image:
     return Image.open(io.BytesIO(data)).convert("RGB")
 
 
+STYLE_REFS = sorted(REFERENCE_DIR.glob("style_*.png"))  # 사장님이 승인한 기존 카드 (전체 디자인 참고)
+IMAGE_QUALITY = env("OPENAI_IMAGE_QUALITY", "high")  # 한글 글자를 정확히 그리려면 high 권장
+
+
+def _text_spec(panel: dict, number: int, total: int) -> str:
+    rows = [f'- Badge (top-left, small brown rounded label): "{number}/{total}"', f'- Headline: "{panel["title"]}"']
+    for ln in panel.get("lines", []):
+        clean = ln.replace("**", "").strip()
+        if not clean:
+            continue
+        mark = "  (emphasize with a bright yellow highlight)" if "**" in ln else ""
+        rows.append(f'- Body: "{clean}"{mark}')
+    return "\n".join(rows)
+
+
+def draw_full_card(panel: dict, number: int, visual_style: str, total: int = 6, problem: str = "") -> Image.Image:
+    """기존 카드처럼 글자까지 AI가 한 장을 통째로 그린다. 로고 띠는 나중에 원본으로 덮어쓴다."""
+    client = OpenAI()
+    model = image_model(client)
+    prompt = (
+        f"Create card {number} of {total} of a Korean tax-information webtoon card news for Instagram.\n"
+        "Match the reference cards EXACTLY in style: same two characters (wavy brown-haired tax accountant "
+        "with round glasses and navy suit; round walnut mascot with a green leaf), warm cream background, "
+        "thick clean black outlines, very bold rounded Korean typography with white outline, "
+        "dark-green / navy-blue / red headline shapes, yellow highlight bars, green check icons, "
+        "speech bubbles, rounded white boxes. Characters at the bottom, cut off like a bust shot.\n"
+        f"Character details: {visual_style}\n\n"
+        f"Layout idea for this card: {panel.get('design', 'headline at top, rounded white box with the body text, characters below')}\n"
+        f"Scene / character action: {panel.get('scene', '')}\n\n"
+        "Render EXACTLY these Korean texts, character by character, with correct spelling. "
+        "Do not add, drop, translate or change any character. Draw NO other text anywhere:\n"
+        f"{_text_spec(panel, number, total)}\n\n"
+        "Keep the bottom 11% of the image as a plain solid dark navy (#0F1E3C) strip with nothing on it "
+        "(it will be replaced by the logo). Characters may be cut off at the top edge of that strip. "
+        "No logos, no watermarks, no white outer margin; the cream background fills the whole square."
+    )
+    if problem:
+        prompt += f"\n\nThe previous attempt had this problem, fix it: {problem}"
+    refs = [p for p in STYLE_REFS if p.exists()]
+    if CHARACTER_REF.exists():
+        refs.append(CHARACTER_REF)
+    if refs:
+        files = [open(p, "rb") for p in refs]
+        try:
+            result = client.images.edit(model=model, image=files, prompt=prompt, size="1024x1024", quality=IMAGE_QUALITY)
+        finally:
+            for f in files:
+                f.close()
+    else:
+        result = client.images.generate(model=model, prompt=prompt, size="1024x1024", quality=IMAGE_QUALITY)
+    data = base64.b64decode(result.data[0].b64_json)
+    return Image.open(io.BytesIO(data)).convert("RGB")
+
+
+def finish_ai_card(art: Image.Image, band: Image.Image) -> Image.Image:
+    """AI가 그린 카드를 1080으로 맞추고 맨 아래 로고 띠를 원본 픽셀로 덮는다."""
+    img = art.resize((SIZE, SIZE), Image.LANCZOS).convert("RGB")
+    img.paste(band, (0, BAND_TOP))
+    if not band_matches(img, band):
+        raise RuntimeError("로고 띠 픽셀이 원본과 다릅니다.")
+    return img
+
+
 def fallback_art() -> Image.Image:
     if FALLBACK_ART.exists():
         return Image.open(FALLBACK_ART).convert("RGB")
