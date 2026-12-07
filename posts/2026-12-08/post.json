@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-08",
+  "prefix": "HODU_261208",
+  "topic": "연말정산 경정청구",
+  "images": [
+    "HODU_261208_01.jpg",
+    "HODU_261208_02.jpg",
+    "HODU_261208_03.jpg",
+    "HODU_261208_04.jpg",
+    "HODU_261208_05.jpg",
+    "HODU_261208_06.jpg"
+  ],
+  "instagram_caption": "연말정산만 했다면 다음 해 3월 10일(연말정산세액 납부기한)부터 5년 내에 경정청구로 환급을 청구할 수 있어요. 환급은 낸 세금(결정세액) 범위에서만 가능하고, 표준세액공제(13만 원)를 받았다면 그만큼 차감되어 환급액이 줄 수 있습니다. 소득공제는 공제액×적용세율만큼 세금이 줄어요. 지방소득세(소득세의 10%)는 관할 지자체에서 별도로 환급돼요. 필요 시 위택스에서 경정청구할 수 있어요.\n\n※ 연말정산만 했다면 다음 해 3월 10일부터 5년 안에 신청해야 합니다. 환급은 낸 세금 범위에서만 가능하며, 표준세액공제(13만 원)를 받았다면 환급액이 줄 수 있습니다.\n\n#세금 #연말정산 #경정청구 #국세기본법 #표준세액공제 #결정세액 #환급가산금 #홈택스 #지방소득세 #근로소득자 #직장인꿀팁 #세테크 #증빙서류 #2026세금 #국세청 #절세정보 #위택스",
+  "threads_text": "연말정산만 했다면 다음 해 3/10부터 5년 내 경정청구 가능합니다. 환급은 낸 세금(결정세액) 한도이며, 표준세액공제를 받았다면 환급액이 줄 수 있어요. 지방소득세(소득세의 10%)는 지자체가 별도 환급하며, 필요 시 위택스에서 경정청구해요.\n\n※ 연말정산만 했다면 다음 해 3월 10일부터 5년 안에 신청해야 합니다. 환급은 낸 세금 범위에서만 가능하며, 표준세액공제(13만 원)를 받았다면 환급액이 줄 수 있습니다.",
+  "fallback_cards": [],
+  "script": {
+    "topic": "연말정산 경정청구",
+    "title": "연말정산 누락? 3/10부터 5년 경정청구!",
+    "panels": [
+      {
+        "design": "headline inside a big cloud-shaped thought bubble",
+        "scene": "The accountant raises a reassuring hand with a file of receipts; the walnut mascot looks anxious, holding a small calculator and crumpled slips. Warm cream background, yellow accent sparks.",
+        "title": "연말정산 놓쳤다?",
+        "accent": "blue",
+        "lines": [
+          "빠진 공제 있어요?",
+          "지금도 가능해요",
+          "**경정청구로 환급**"
+        ]
+      },
+      {
+        "design": "two-column table: green label pills on the left, yellow value pills on the right",
+        "scene": "The accountant points to a wall calendar circled on Mar 10; the walnut stamps a green 'OK' on documents.",
+        "title": "기한·대상 확인",
+        "accent": "green",
+        "lines": [
+          "연말정산한 직장인",
+          "증빙 있으면 OK",
+          "**납부기한(3/10) 후 5년**"
+        ]
+      },
+      {
+        "design": "equation layout with blue math symbols and big numbers",
+        "scene": "A blue calculator display reads '30만-13만=17만'; the accountant gestures 'limit' with a hand; the walnut nods approvingly.",
+        "title": "환급 계산 핵심",
+        "accent": "blue",
+        "lines": [
+          "세액공제 30만 누락",
+          "낸 세금 한도로 환급",
+          "**가산세 없습니다**"
+        ]
+      },
+      {
+        "design": "step-by-step flow with numbered green circles",
+        "scene": "Laptop UI shows HomeTax path; the accountant clicks '종합소득세>근로 경정'; the walnut clips a receipt.",
+        "title": "신청 경로·서류",
+        "accent": "green",
+        "lines": [
+          "홈택스>세금신고",
+          "종소세>근로 경정",
+          "**누락 증빙 첨부**"
+        ]
+      },
+      {
+        "design": "red explosion-burst headline with a yellow warning box",
+        "scene": "The accountant makes a T-hand to a red '수정신고' folder and points to a green '경정청구' file; a coin shows a tiny interest sign.",
+        "title": "주의·자주 묻는점",
+        "accent": "red",
+        "lines": [
+          "추가납부는 수정신고",
+          "환급가산금 붙을수도",
+          "**지방소득세도 10%**"
+        ]
+      },
+      {
+        "design": "checklist with green check icons",
+        "scene": "The accountant and walnut hold a clipboard checklist; the walnut presses a big green 'Apply' button.",
+        "title": "체크하고 신청!",
+        "accent": "green",
+        "lines": [
+          "빠진 공제 찾기",
+          "홈택스에서 진행",
+          "**5년 안에 신청!**"
+        ]
+      }
+    ],
+    "instagram": "연말정산만 했다면 다음 해 3월 10일(연말정산세액 납부기한)부터 5년 내에 경정청구로 환급을 청구할 수 있어요. 환급은 낸 세금(결정세액) 범위에서만 가능하고, 표준세액공제(13만 원)를 받았다면 그만큼 차감되어 환급액이 줄 수 있습니다. 소득공제는 공제액×적용세율만큼 세금이 줄어요. 지방소득세(소득세의 10%)는 관할 지자체에서 별도로 환급돼요. 필요 시 위택스에서 경정청구할 수 있어요.",
+    "hashtags": [
+      "#세금",
+      "#연말정산",
+      "#경정청구",
+      "#국세기본법",
+      "#표준세액공제",
+      "#결정세액",
+      "#환급가산금",
+      "#홈택스",
+      "#지방소득세",
+      "#근로소득자",
+      "#직장인꿀팁",
+      "#세테크",
+      "#증빙서류",
+      "#2026세금",
+      "#국세청",
+      "#절세정보",
+      "#위택스"
+    ],
+    "threads": "연말정산만 했다면 다음 해 3/10부터 5년 내 경정청구 가능합니다. 환급은 낸 세금(결정세액) 한도이며, 표준세액공제를 받았다면 환급액이 줄 수 있어요. 지방소득세(소득세의 10%)는 지자체가 별도 환급하며, 필요 시 위택스에서 경정청구해요.",
+    "sources": [
+      {
+        "name": "국세기본법 제45조의2(경정청구)",
+        "url": "https://www.law.go.kr/법령/국세기본법/제45조의2"
+      },
+      {
+        "name": "국세기본법 제52조(국세환급가산금)",
+        "url": "https://www.law.go.kr/법령/국세기본법/제52조"
+      },
+      {
+        "name": "국세기본법 시행령 제43조의3(국세환급가산금 기산일)",
+        "url": "https://www.law.go.kr/법령/국세기본법시행령/제43조의3"
+      },
+      {
+        "name": "소득세법 제15조(세액 계산 순서)",
+        "url": "https://www.law.go.kr/법령/소득세법/제15조"
+      },
+      {
+        "name": "소득세법 제59조의4(특별·표준세액공제)",
+        "url": "https://www.law.go.kr/법령/소득세법/제59조의4"
+      },
+      {
+        "name": "국세법령정보시스템 질의회신(서면-2023-징세-3929 [징세과-2526], 2024.6.14)",
+        "url": "https://taxlaw.nts.go.kr/qt/USEQTA002P.do?ntstDcmId=200000000000006380"
+      },
+      {
+        "name": "지방세법 제92조(종합소득 개인지방소득세 세율)",
+        "url": "https://www.law.go.kr/법령/지방세법/제92조"
+      },
+      {
+        "name": "지방세기본법 제50조(경정 등의 청구)",
+        "url": "https://www.law.go.kr/법령/지방세기본법/제50조"
+      },
+      {
+        "name": "국세기본법 제51조(국세환급금의 충당과 환급)",
+        "url": "https://www.law.go.kr/법령/국세기본법/제51조"
+      },
+      {
+        "name": "홈택스(경정청구 전자신청)",
+        "url": "https://www.hometax.go.kr"
+      }
+    ],
+    "caution": "연말정산만 했다면 다음 해 3월 10일부터 5년 안에 신청해야 합니다. 환급은 낸 세금 범위에서만 가능하며, 표준세액공제(13만 원)를 받았다면 환급액이 줄 수 있습니다.",
+    "facts": [
+      "연말정산 누락 공제는 경정청구로 정정 가능함(국세기본법 제45조의2).",
+      "연말정산만 한 근로자는 연말정산세액 납부기한(다음 해 3월 10일) 경과 후 5년 내 청구함(국세기본법 제45조의2 제5항, 서면-2023-징세-3929).",
+      "원천세 반기별 납부 사업장은 연말정산세액 납부기한이 7월 10일이며, 이 경우 경정청구 기산일도 그 다음날로 봄(국세기본법 제45조의2 제5항).",
+      "종합소득세 확정신고를 한 경우에는 법정신고기한(5월 31일) 경과 후 5년 내가 원칙임(국세기본법 제45조의2 제1항).",
+      "환급은 과오납금 범위로, 이미 낸 세금(결정세액)을 넘을 수 없음(국세기본법 제51조).",
+      "특별세액공제로 전환 시 표준세액공제(13만 원)와 중복 불가하여 그만큼 차감됨(소득세법 제59조의4 제9항).",
+      "경정으로 과다납부 환급 시 무신고·과소신고 가산세 규정은 적용되지 않음(국세기본법 제47조의2, 제47조의3).",
+      "홈택스 신청 경로: 세금신고 > 종합소득세 > 근로소득 신고 > 경정청구(홈택스 안내).",
+      "환급가산금이 지급될 수 있으며 산정은 법률 및 시행령에 따름(국세기본법 제52조, 시행령 제43조의3).",
+      "개인지방소득세는 종합소득세의 1/10 수준 세율(표준세율)로 계산되며, 국세 경정 시 지자체가 직권 경정하거나 납세자 청구로 별도 환급됨(지방세법 제92조, 지방세기본법 제50조)."
+    ],
+    "review_rounds": 5
+  }
+}
