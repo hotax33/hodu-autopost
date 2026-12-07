@@ -23,12 +23,23 @@ SNS에 올라갈 세금 정보 웹툰 대본을 게시 전에 검수합니다. �
 6. 출처(sources)가 실제 공식 기관 자료인지, 주의사항(caution)에 중요한 예외가 담겼는지
 7. 카드 본문(lines)이 한 줄 25자 안팎으로 짧은지
 
-확실하지 않은 숫자나 기한은 웹 검색으로 국세청(nts.go.kr), 국가법령정보센터(law.go.kr), 기획재정부 등 공식 자료를 확인하세요.
-사소한 문체 취향은 지적하지 마세요. 사실 오류와 오해 소지만 지적하세요.
+확실하지 않은 숫자나 기한은 웹 검색으로 국세청(nts.go.kr), 국가법령정보센터(law.go.kr), 재정경제부 등 공식 자료를 확인하세요.
+사소한 문체 취향은 지적하지 마세요.
+
+문제마다 severity를 정하세요.
+- "critical": 이대로 게시하면 틀린 정보가 되는 것. 틀린 숫자·세율·한도·기한·적용 대상·적용 연도, 계산 오류,
+  본문만 읽은 독자가 손해 보는 행동을 하게 만드는 표현, 존재하지 않거나 엉뚱한 기관의 출처.
+- "minor": 틀린 것은 아니지만 더 낫게 할 수 있는 것. 예외 보충, 표현 다듬기, 출처를 더 구체적인 링크로 바꾸기,
+  캡션의 단정적 어투 완화 등.
+카드 한 장에는 15자 안팎 1~3줄만 들어가므로 모든 예외를 카드 본문에 넣으라고 요구하지 마세요.
+중요한 예외가 caution에 들어 있으면 카드 본문에서 빠진 것은 minor입니다.
+
+이전 검수 의견이 함께 주어지면, 그 의견이 반영됐는지부터 확인하세요. 반영됐다면 같은 부분을 다시 문제 삼지 말고,
+새로 찾은 문제는 정말 critical한 것만 critical로 표시하세요. 검수가 끝없이 이어지지 않게 하는 것도 중요합니다.
 
 검수가 끝나면 마지막에 아래 형식의 JSON을 ```json 코드 블록 하나로 출력하세요.
-{"verdict": "pass" 또는 "fail", "issues": [{"where": "카드 번호 또는 instagram/threads/sources/caution","problem": "무엇이 틀렸는지", "correction": "올바른 내용과 근거"}]}
-문제가 하나도 없을 때만 pass입니다."""
+{"verdict": "pass" 또는 "fail", "issues": [{"severity": "critical" 또는 "minor", "where": "카드 번호 또는 instagram/threads/sources/caution","problem": "무엇이 틀렸는지", "correction": "올바른 내용과 근거"}]}
+critical 문제가 하나도 없으면 pass입니다(minor가 있어도 pass)."""
 
 IMAGE_REVIEW_SCHEMA = {
     "type": "object",
@@ -59,14 +70,12 @@ class Reviewer:
     def _text_of(self, response) -> str:
         return "".join(b.text for b in response.content if b.type == "text")
 
-    def review_script(self, script: dict, today: str) -> dict:
-        messages = [
-            {
-                "role": "user",
-                "content": f"오늘 날짜: {today}\n\n아래 대본을 검수해 주세요.\n\n"
-                + json.dumps(script, ensure_ascii=False, indent=2),
-            }
-        ]
+    def review_script(self, script: dict, today: str, previous_feedback: str | None = None) -> dict:
+        prompt = f"오늘 날짜: {today}\n\n"
+        if previous_feedback:
+            prompt += "이전 검수 의견(이 대본은 이 의견을 받고 수정한 것입니다):\n" + previous_feedback + "\n\n"
+        prompt += "아래 대본을 검수해 주세요.\n\n" + json.dumps(script, ensure_ascii=False, indent=2)
+        messages = [{"role": "user", "content": prompt}]
         response = None
         for _ in range(6):
             with self.client.beta.messages.stream(

@@ -28,7 +28,7 @@ from .images import combine, compose_card, draw_card_art, fallback_art, logo_ban
 from .reviewer import Reviewer
 from .writer import Writer
 
-MAX_SCRIPT_ROUNDS = 3  # 검수 → 수정을 최대 몇 번 할지
+MAX_SCRIPT_ROUNDS = 5  # 검수 → 수정을 최대 몇 번 할지
 MAX_IMAGE_ROUNDS = 3  # 문제 있는 카드를 최대 몇 번 다시 그릴지
 
 
@@ -41,7 +41,7 @@ def format_feedback(result: dict) -> str:
     if not result.get("issues"):
         return "- [전체] 검수자가 통과시키지 않았습니다. 사실관계를 다시 확인하고 불확실한 숫자는 빼 주세요."
     return "\n".join(
-        f"- [{i.get('where', '')}] 문제: {i.get('problem', '')}\n  올바른 내용: {i.get('correction', '')}"
+        f"- [{'보완' if i.get('severity') == 'minor' else '오류'} / {i.get('where', '')}] 문제: {i.get('problem', '')}\n  올바른 내용: {i.get('correction', '')}"
         for i in result.get("issues", [])
     )
 
@@ -51,19 +51,40 @@ def write_and_review(style: str, today: str, done_topics: list[str]) -> dict:
     reviewer = Reviewer()
     log("GPT가 대본을 쓰는 중...")
     script = writer.draft(today, done_topics)
+    previous = None
+    passed = None  # critical 문제 없이 통과한 가장 최근 대본
+    polished = False  # 통과 후 minor 의견을 한 번 반영했는지
     for round_no in range(1, MAX_SCRIPT_ROUNDS + 1):
         log(f"Claude가 대본을 검수하는 중... ({round_no}/{MAX_SCRIPT_ROUNDS}) 주제: {script.get('topic')}")
-        result = reviewer.review_script(script, today)
-        if result.get("verdict") == "pass" and not result.get("issues"):
-            log("대본 검수 통과")
-            script["review_rounds"] = round_no
-            return script
+        result = reviewer.review_script(script, today, previous)
+        issues = result.get("issues") or []
+        critical = [i for i in issues if i.get("severity") != "minor"]
+        if result.get("verdict") == "fail" and not issues:
+            critical = [{}]
         feedback = format_feedback(result)
-        log("검수에서 문제 발견:\n" + feedback)
+        if not critical:
+            script["review_rounds"] = round_no
+            passed = script
+            if issues and not polished and round_no < MAX_SCRIPT_ROUNDS:
+                log("검수 통과(틀린 내용 없음). 보완 의견을 한 번 반영합니다:\n" + feedback)
+                polished = True
+                previous = feedback
+                script = writer.revise(feedback + "\n\n위는 보완 의견입니다. 맞는 내용은 바꾸지 말고 의견만 반영하세요.")
+                continue
+            if issues:
+                log("검수 통과. 남은 보완 의견(게시에는 지장 없음):\n" + feedback)
+            else:
+                log("대본 검수 통과")
+            return script
+        log("검수에서 틀린 내용 발견:\n" + feedback)
         if round_no == MAX_SCRIPT_ROUNDS:
             break
         log("GPT에게 수정을 요청하는 중...")
+        previous = feedback
         script = writer.revise(feedback)
+    if passed is not None:
+        log("보완본에서 새 문제가 나와, 앞서 통과한 대본으로 게시합니다.")
+        return passed
     sys.exit(f"[중단] {MAX_SCRIPT_ROUNDS}번 수정해도 검수를 통과하지 못해 오늘은 게시하지 않습니다.")
 
 
