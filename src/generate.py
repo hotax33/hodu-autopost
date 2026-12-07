@@ -18,6 +18,7 @@ from .common import (
     HISTORY_FILE,
     OUT_DIR,
     PANEL_COUNT,
+    env,
     log,
     post_dir,
     read_json,
@@ -172,8 +173,10 @@ def main() -> None:
     prefix = f"HODU_{date:%y%m%d}"
     record_dir = post_dir(date)
     if (record_dir / "post.json").exists():
-        log(f"{date} 게시물이 이미 만들어져 있어 건너뜁니다.")
-        return
+        if env("GITHUB_EVENT_NAME") != "workflow_dispatch":
+            log(f"{date} 게시물이 이미 만들어져 있어 건너뜁니다.")
+            return
+        log(f"{date} 게시물이 이미 있지만 직접 실행이라 새로 만듭니다.")
 
     band = logo_band()  # 원본 로고가 없으면 여기서 바로 중단
     out_dir = OUT_DIR / f"{date:%y%m%d}"
@@ -207,6 +210,7 @@ def main() -> None:
     }
     write_json(record_dir / "post.json", post)
     shutil.copy(md_path, record_dir / md_path.name)
+    history = [h for h in history if not (isinstance(h, dict) and h.get("date") == date.isoformat())]
     history.append({"date": date.isoformat(), "topic": script["topic"]})
     write_json(HISTORY_FILE, history)
     log(f"완료: {out_dir}")

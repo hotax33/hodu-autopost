@@ -10,13 +10,14 @@
 import base64
 import io
 import pathlib
+import re
 
 from openai import OpenAI
 from PIL import Image, ImageDraw, ImageFont
 
 from .common import CONFIG_DIR, env, log
 
-IMAGE_MODEL = env("OPENAI_IMAGE_MODEL", "gpt-image-1")
+IMAGE_MODEL = env("OPENAI_IMAGE_MODEL")  # 비워 두면 쓸 수 있는 최신 gpt-image 모델을 자동 선택
 REFERENCE_DIR = CONFIG_DIR / "reference"
 LOGO_SOURCE = REFERENCE_DIR / "logo_source.png"  # 로고 띠를 떼어 올 1080x1080 원본
 CHARACTER_REF = REFERENCE_DIR / "characters.png"  # 캐릭터 참고 이미지 (글자 없는 부분)
@@ -74,8 +75,38 @@ def band_matches(img: Image.Image, band: Image.Image, offset=(0, 0)) -> bool:
 
 # ---------------- 일러스트 생성 ----------------
 
+_chosen_model: str | None = None
+
+
+def _version_key(model_id: str):
+    return [int(n) for n in re.findall(r"\d+", model_id)]
+
+
+def image_model(client: OpenAI) -> str:
+    """쓸 그림 모델을 고른다. OPENAI_IMAGE_MODEL이 있으면 그것을, 없으면 이 키로 쓸 수 있는 최신 gpt-image 모델을 쓴다."""
+    global _chosen_model
+    if _chosen_model:
+        return _chosen_model
+    if IMAGE_MODEL:
+        _chosen_model = IMAGE_MODEL
+    else:
+        try:
+            ids = [m.id for m in client.models.list() if m.id.startswith("gpt-image")]
+        except Exception as e:
+            log(f"모델 목록을 읽지 못했습니다: {e}")
+            ids = []
+        log(f"이 키로 쓸 수 있는 그림 모델: {', '.join(sorted(ids)) or '(없음)'}")
+        # 날짜가 붙은 고정 버전·mini보다 기본 이름을 우선하고, 그중 번호가 가장 높은 것
+        plain = [i for i in ids if "mini" not in i and not re.search(r"\d{4}-\d{2}-\d{2}", i)]
+        pool = plain or [i for i in ids if "mini" not in i] or ids
+        _chosen_model = max(pool, key=_version_key) if pool else "gpt-image-1"
+    log(f"그림 모델: {_chosen_model}")
+    return _chosen_model
+
+
 def draw_card_art(scene: str, visual_style: str) -> Image.Image:
     client = OpenAI()
+    model = image_model(client)
     prompt = (
         f"{visual_style}\n\nScene: {scene}\n\n"
         "Square image with a plain warm cream background (#FCF4E5). "
@@ -86,7 +117,7 @@ def draw_card_art(scene: str, visual_style: str) -> Image.Image:
     if CHARACTER_REF.exists():
         with open(CHARACTER_REF, "rb") as f:
             result = client.images.edit(
-                model=IMAGE_MODEL,
+                model=model,
                 image=f,
                 prompt="Keep both characters' appearance identical to the reference image "
                 "(the glasses-wearing tax accountant and the walnut mascot), but change their pose, "
@@ -94,7 +125,7 @@ def draw_card_art(scene: str, visual_style: str) -> Image.Image:
                 size="1024x1024",
             )
     else:
-        result = client.images.generate(model=IMAGE_MODEL, prompt=prompt, size="1024x1024")
+        result = client.images.generate(model=model, prompt=prompt, size="1024x1024")
     data = base64.b64decode(result.data[0].b64_json)
     return Image.open(io.BytesIO(data)).convert("RGB")
 
