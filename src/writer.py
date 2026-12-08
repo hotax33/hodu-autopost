@@ -61,10 +61,15 @@ class Writer:
             raise ValueError(f"컷 수가 {PANEL_COUNT}개가 아닙니다: {len(script.get('panels', []))}개")
         return script
 
-    def draft(self, today: str, recent_topics: list[str]) -> dict:
+    def draft(self, today: str, recent_topics: list[str], category: str = "") -> dict:
         recent = "\n".join(f"- {t}" for t in recent_topics) or "(없음)"
+        field = (
+            f"오늘의 분야는 '{category}'입니다. 반드시 이 분야 안에서, 지금 시기에 독자에게 쓸모 있는 구체적인 주제 하나를 고르세요.\n"
+            if category
+            else ""
+        )
         return self._ask(
-            f"오늘 날짜는 {today}입니다. 오늘 올릴 6장 카드뉴스 대본을 써 주세요.\n"
+            f"오늘 날짜는 {today}입니다. 오늘 올릴 6장 카드뉴스 대본을 써 주세요.\n" + field +
             f"이미 다룬 아래 주제와 겹치지 않는 새 주제로 해 주세요:\n{recent}\n"
             f"세법 기준은 {today[:4]}년 현재 시행 중인 내용으로 써 주세요."
         )

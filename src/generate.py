@@ -6,6 +6,7 @@
   posts/YYYY-MM-DD/  post.json, HODU_YYMMDD_POSTS.md  (저장소에 기록)
 """
 import json
+import random
 import re
 import shutil
 import sys
@@ -31,6 +32,7 @@ from .writer import Writer
 
 MAX_SCRIPT_ROUNDS = 5  # 검수 → 수정을 최대 몇 번 할지
 MAX_IMAGE_ROUNDS = 3  # 문제 있는 카드를 최대 몇 번 다시 그릴지
+RECENT_CATEGORY_DAYS = 5  # 최근 며칠 동안 다룬 분야는 피함
 
 
 def visual_style(style_md: str) -> str:
@@ -47,11 +49,24 @@ def format_feedback(result: dict) -> str:
     )
 
 
-def write_and_review(style: str, today: str, done_topics: list[str]) -> dict:
+def pick_category(style_md: str, history: list) -> str:
+    """style.md의 '주제 분야' 중 최근 며칠 다루지 않은 분야를 무작위로 고른다."""
+    section = re.search(r"##\s*주제 분야[^\n]*\n(.*?)(?=\n##\s|\Z)", style_md, re.DOTALL)
+    cats = re.findall(r"^-\s*([^:\n]+):\s*(.*)$", section.group(1), re.MULTILINE) if section else []
+    if not cats:
+        return ""
+    recent = [h.get("category") for h in history[-RECENT_CATEGORY_DAYS:] if isinstance(h, dict)]
+    pool = [c for c in cats if c[0].strip() not in recent] or cats
+    name, desc = random.choice(pool)
+    log(f"오늘의 분야: {name.strip()}")
+    return f"{name.strip()} ({desc.strip()})"
+
+
+def write_and_review(style: str, today: str, done_topics: list[str], category: str = "") -> dict:
     writer = Writer(style)
     reviewer = Reviewer()
     log("GPT가 대본을 쓰는 중...")
-    script = writer.draft(today, done_topics)
+    script = writer.draft(today, done_topics, category)
     previous = None
     passed = None  # critical 문제 없이 통과한 가장 최근 대본
     polished = False  # 통과 후 minor 의견을 한 번 반영했는지
@@ -209,7 +224,8 @@ def main() -> None:
 
     style_md = (CONFIG_DIR / "style.md").read_text(encoding="utf-8")
     history = read_json(HISTORY_FILE, [])
-    script = write_and_review(style_md, date.isoformat(), [h["topic"] for h in history])
+    category = pick_category(style_md, history)
+    script = write_and_review(style_md, date.isoformat(), [h["topic"] for h in history], category)
     pngs, jpgs, used_fallback = make_cards(script, style_md, out_dir, prefix, band)
 
     combined = out_dir / f"{prefix}_COMBINED.png"
@@ -234,7 +250,7 @@ def main() -> None:
     write_json(record_dir / "post.json", post)
     shutil.copy(md_path, record_dir / md_path.name)
     history = [h for h in history if not (isinstance(h, dict) and h.get("date") == date.isoformat())]
-    history.append({"date": date.isoformat(), "topic": script["topic"]})
+    history.append({"date": date.isoformat(), "category": category.split(" (")[0], "topic": script["topic"]})
     write_json(HISTORY_FILE, history)
     log(f"완료: {out_dir}")
     print(json.dumps({"topic": post["topic"], "prefix": prefix}, ensure_ascii=False))
