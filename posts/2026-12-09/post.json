@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-09",
+  "prefix": "HODU_261209",
+  "topic": "사업자 경비 적격증빙",
+  "images": [
+    "HODU_261209_01.jpg",
+    "HODU_261209_02.jpg",
+    "HODU_261209_03.jpg",
+    "HODU_261209_04.jpg",
+    "HODU_261209_05.jpg",
+    "HODU_261209_06.jpg"
+  ],
+  "instagram_caption": "연말 지출이 많을수록 ‘적격증빙’이 중요해요. 건당 3만원을 초과하면 세금계산서·계산서·카드전표·지출증빙용 현금영수증 중 하나를 꼭 받으세요. 못 받으면 지출금액(부가세 포함)의 2% 가산세가 붙습니다. 대중교통·자판기 등 일부 특례를 빼고 간이영수증만 받으면 가산세 대상이에요.\n\n※ 거래처 기업업무추진비(접대비)는 3만원 초과 시 증빙이 없으면 비용 자체가 인정되지 않습니다. 개인은 신규 또는 직전연도 수입 4,800만원 미만이면 가산세가 면제될 수 있습니다.\n\n#세금 #사업자 #경비 #적격증빙 #현금영수증 #신용카드전표 #세금계산서 #가산세 #절세팁 #연말지출 #호두세무회계 #인스타세무 #부가세 #종소세 #법인세 #증빙관리",
+  "threads_text": "건당 3만원 초과 지출은 적격증빙이 필수입니다. 미수취 시 지출금액(부가세 포함)의 2% 가산세가 붙어요. 대중교통·자판기 등 특례 외엔 간이영수증만으론 가산세 대상!\n\n※ 거래처 기업업무추진비(접대비)는 3만원 초과 시 증빙이 없으면 비용 자체가 인정되지 않습니다. 개인은 신규 또는 직전연도 수입 4,800만원 미만이면 가산세가 면제될 수 있습니다.",
+  "fallback_cards": [],
+  "script": {
+    "topic": "사업자 경비 적격증빙",
+    "title": "연말 경비, 3만원 초과 땐 증빙 꼭 받자!",
+    "panels": [
+      {
+        "design": "headline inside a big cloud-shaped thought bubble",
+        "scene": "The accountant holds a stack of receipts and a December calendar; the walnut mascot tilts its head with a big question mark.",
+        "title": "연말 경비, 증빙?",
+        "accent": "blue",
+        "lines": [
+          "지출 많은 12월",
+          "무엇이 경비될까",
+          "**핵심만 콕!**"
+        ]
+      },
+      {
+        "design": "two-column table: green label pills on the left, yellow value pills on the right",
+        "scene": "The accountant points to a 2026 wall calendar and a bold price tag reading 30,000; the walnut takes notes with a pencil.",
+        "title": "2026년, 3만원 기준",
+        "accent": "green",
+        "lines": [
+          "2026년 현행 기준",
+          "건당 3만원 초과",
+          "**개인·법인 공통**"
+        ]
+      },
+      {
+        "design": "checklist with green check icons",
+        "scene": "Icons for tax invoice, invoice, card slip, cash receipt glow; the walnut stamps APPROVED while holding a simple receipt aside.",
+        "title": "무엇이 증빙인가",
+        "accent": "green",
+        "lines": [
+          "세금계산서·계산서",
+          "카드전표·현금영수증",
+          "**간이영수증은 가산세**"
+        ]
+      },
+      {
+        "design": "red explosion-burst headline with a yellow warning box",
+        "scene": "A red alert symbol; the accountant makes a stop gesture; the walnut sweats holding a crumpled simple receipt.",
+        "title": "미수취, 가산세 2%",
+        "accent": "red",
+        "lines": [
+          "3만원 초과 미수취 땐",
+          "지출액의 2% 가산",
+          "**부가세 포함 금액**"
+        ]
+      },
+      {
+        "design": "calculator and long receipt infographic layout",
+        "scene": "The accountant taps a calculator showing 1,100,000 and 22,000; a staff dinner receipt hangs; the walnut gives a thumbs-up.",
+        "title": "예시로 딱 계산",
+        "accent": "blue",
+        "lines": [
+          "직원 회식비 110만",
+          "증빙 없으면 2.2만",
+          "**카드 땐 0원**"
+        ]
+      },
+      {
+        "design": "clipboard checklist with green tick marks",
+        "scene": "Both review a clipboard to-do list; a business credit card and cash-receipt app icons appear; they look determined.",
+        "title": "지금 할 일 체크",
+        "accent": "green",
+        "lines": [
+          "개인만 사업용 카드 등록",
+          "현금영수증 꼭 요청",
+          "**3만원 초과 꼭 증빙**"
+        ]
+      }
+    ],
+    "instagram": "연말 지출이 많을수록 ‘적격증빙’이 중요해요. 건당 3만원을 초과하면 세금계산서·계산서·카드전표·지출증빙용 현금영수증 중 하나를 꼭 받으세요. 못 받으면 지출금액(부가세 포함)의 2% 가산세가 붙습니다. 대중교통·자판기 등 일부 특례를 빼고 간이영수증만 받으면 가산세 대상이에요.",
+    "hashtags": [
+      "#세금",
+      "#사업자",
+      "#경비",
+      "#적격증빙",
+      "#현금영수증",
+      "#신용카드전표",
+      "#세금계산서",
+      "#가산세",
+      "#절세팁",
+      "#연말지출",
+      "#호두세무회계",
+      "#인스타세무",
+      "#부가세",
+      "#종소세",
+      "#법인세",
+      "#증빙관리"
+    ],
+    "threads": "건당 3만원 초과 지출은 적격증빙이 필수입니다. 미수취 시 지출금액(부가세 포함)의 2% 가산세가 붙어요. 대중교통·자판기 등 특례 외엔 간이영수증만으론 가산세 대상!",
+    "sources": [
+      {
+        "name": "국가법령정보센터 - 법인세법 제116조(지출증명서류의 수취 및 보관)",
+        "url": "https://www.law.go.kr/법령/법인세법/제116조"
+      },
+      {
+        "name": "국가법령정보센터 - 소득세법 제160조의2(경비 등의 지출증명 수취 및 보관)",
+        "url": "https://www.law.go.kr/법령/소득세법/제160조의2"
+      },
+      {
+        "name": "국가법령정보센터 - 법인세법 시행령 제158조(지출증명서류의 수취 및 보관)",
+        "url": "https://www.law.go.kr/법령/법인세법시행령/제158조"
+      },
+      {
+        "name": "국가법령정보센터 - 법인세법 제75조의5(지출증명서류 미수취 가산세)",
+        "url": "https://www.law.go.kr/법령/법인세법/제75조의5"
+      },
+      {
+        "name": "국가법령정보센터 - 소득세법 제81조의6(지출증명서류 미수취 가산세)",
+        "url": "https://www.law.go.kr/법령/소득세법/제81조의6"
+      },
+      {
+        "name": "국가법령정보센터 - 법인세법 시행규칙 제79조(지출증명서류의 수취 특례)",
+        "url": "https://www.law.go.kr/법령/법인세법시행규칙/제79조"
+      },
+      {
+        "name": "국가법령정보센터 - 법인세법 제25조(기업업무추진비의 손금불산입 등)",
+        "url": "https://www.law.go.kr/법령/법인세법/제25조"
+      },
+      {
+        "name": "국가법령정보센터 - 소득세법 제35조(기업업무추진비의 필요경비 불산입 등)",
+        "url": "https://www.law.go.kr/법령/소득세법/제35조"
+      }
+    ],
+    "caution": "거래처 기업업무추진비(접대비)는 3만원 초과 시 증빙이 없으면 비용 자체가 인정되지 않습니다. 개인은 신규 또는 직전연도 수입 4,800만원 미만이면 가산세가 면제될 수 있습니다.",
+    "facts": [
+      "건당 3만원 초과 지출에 적격증빙 수취 의무: 법인세법 시행령 제158조, 법인세법 제116조, 소득세법 제160조의2",
+      "적격증빙 범위: 세금계산서·계산서·신용카드매출전표·지출증빙용 현금영수증: 법인세법 제116조 제2항, 소득세법 제160조의2 제2항",
+      "간이영수증만 받으면 적격증빙 아님 → 사실 입증 시 경비 인정 가능하나 미수취 가산세 부과: 법인세법 제75조의5, 소득세법 제81조의6",
+      "미수취 가산세는 지출금액(부가세 포함)의 2%: 법인세법 제75조의5, 소득세법 제81조의6, 조세심판원 조심2016부1556",
+      "대중교통·자동판매기·무인설비 등은 증빙 수취 특례: 법인세법 시행령 제158조 제2항, 시행규칙 제79조",
+      "기업업무추진비(접대비)는 3만원 초과 시 증빙 없으면 법인은 손금불산입, 개인은 필요경비 불산입: 법인세법 제25조 제2항, 소득세법 제35조 제2항",
+      "또한 기업업무추진비는 미수취 가산세 제외 대상: 법인세법 제75조의5 제2항 제1호",
+      "소규모 개인사업자(신규 또는 직전연도 수입금액 4,800만원 미만) 가산세 면제: 소득세법 제81조의6",
+      "사례: 직원 회식비 1,100,000원 미수취 시 가산세 22,000원(1,100,000×2%)"
+    ],
+    "review_rounds": 3
+  }
+}
