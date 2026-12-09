@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-10",
+  "prefix": "HODU_261210",
+  "topic": "프리랜서 원천세·12월 점검",
+  "images": [
+    "HODU_261210_01.jpg",
+    "HODU_261210_02.jpg",
+    "HODU_261210_03.jpg",
+    "HODU_261210_04.jpg",
+    "HODU_261210_05.jpg",
+    "HODU_261210_06.jpg"
+  ],
+  "instagram_caption": "프리랜서 원천세는 ‘끝세금’이 아니라 선납세금이에요. 2026년 소득은 내년 5월(5.1~5.31)에 종합소득세로 최종 정산합니다. 2027.1.1 이후 ‘지급분’부터 2.2%(소득세 2%+지방소득세 0.2%)로 인하되며, 기준은 일한 날이 아니라 받는 날이에요(의료보건용역·보험설계사 등 제외). 사업자등록이 없어도 실제 업무 지출이면 개인카드 전표·현금영수증으로 경비 입증 가능하니 ‘업무 전용 카드 1장’을 정하고 영수증을 모아두세요. 간편장부 대상(인적용역은 직전연도 수입 7,500만원 미만, 전문직 제외)이라면 장부로 경비를 챙기면 유리해요.\n\n※ 2026년 지급분 3.3%, 2027.1.1 이후 지급분 2.2%(의료보건용역·보험설계사 등 제외). 경비율·장부에 따라 환급·추납이 달라지고, 연말정산 대상은 5월 신고 불필요할 수 있어요.\n\n#세금 #프리랜서 #N잡 #부업 #원천징수 #3점3퍼 #2점2퍼 #종합소득세 #지방소득세 #간편장부 #업무용카드 #현금영수증 #환급 #세무팁 #2026세금 #2027세율 #호두세무회계 #인적용역 #사업소득",
+  "threads_text": "프리랜서 원천세는 선납세금입니다. 2027.1.1 이후 ‘지급분’부터 2.2%(2%+0.2%)로 바뀌고 기준은 일한 날이 아니라 받는 날이에요(의료보건용역·보험설계사 등 제외). 2026년 소득은 내년 5월(5.1~5.31)에 최종 정산! 지금부터 증빙을 모아두세요.\n\n※ 2026년 지급분 3.3%, 2027.1.1 이후 지급분 2.2%(의료보건용역·보험설계사 등 제외). 경비율·장부에 따라 환급·추납이 달라지고, 연말정산 대상은 5월 신고 불필요할 수 있어요.",
+  "fallback_cards": [],
+  "script": {
+    "topic": "프리랜서 원천세·12월 점검",
+    "title": "프리랜서 원천세? 내년 5월에 정산!",
+    "panels": [
+      {
+        "design": "headline inside a big cloud-shaped thought bubble",
+        "scene": "The accountant points at a bold 'withholding tax?' badge while Hodu tilts its head with a question mark. A desk with receipts and a wall calendar.",
+        "title": "원천세면 끝?",
+        "accent": "blue",
+        "lines": [
+          "연말정산 끝났나?",
+          "N잡은 어떻게?",
+          "**내년 5월 신고!**"
+        ]
+      },
+      {
+        "design": "two-column table: green label pills on the left, yellow value pills on the right",
+        "scene": "Blackboard shows 3%+0.3% → 2%+0.2%. The accountant smiles; Hodu taps a tiny abacus.",
+        "title": "원천세율 변화",
+        "accent": "blue",
+        "lines": [
+          "26년: 3%+0.3%",
+          "27년~: 2%+0.2%",
+          "**둘 다 기납부**"
+        ]
+      },
+      {
+        "design": "horizontal timeline with calendar icons and green date pills",
+        "scene": "Wall calendar with May highlighted; the accountant traces a timeline from 2026 income to May filing while Hodu pins '5.1~5.31'.",
+        "title": "언제 신고하나",
+        "accent": "green",
+        "lines": [
+          "대상: 2026소득",
+          "근로+사업 합산",
+          "**기한 5.1~5.31**"
+        ]
+      },
+      {
+        "design": "big calculator display with numbers and a blue Q&A tag",
+        "scene": "Calculator shows 1,000,000 → 33,000 and 22,000; the accountant points to a 'payment date' label; Hodu holds a pay slip.",
+        "title": "100만원 받으면?",
+        "accent": "blue",
+        "lines": [
+          "26년 지급분 33,000",
+          "27년 1월부터 22,000",
+          "**5월에 정산**"
+        ]
+      },
+      {
+        "design": "checklist with green check icons and clipped receipts",
+        "scene": "The accountant files receipts into a folder; Hodu places a 'WORK' sticker on one card.",
+        "title": "지금 준비 3가지",
+        "accent": "green",
+        "lines": [
+          "수입·증빙 정리",
+          "업무 전용카드",
+          "**영수증 꼭 보관**"
+        ]
+      },
+      {
+        "design": "green ribbon headline with a yellow call-to-action button",
+        "scene": "The accountant gives a thumbs-up; Hodu lifts a 'Save' sticky note with sparkles.",
+        "title": "한줄 요약·실천",
+        "accent": "green",
+        "lines": [
+          "26년은 3.3%",
+          "27년부터 2.2%",
+          "**지금 증빙 모으기**"
+        ]
+      }
+    ],
+    "instagram": "프리랜서 원천세는 ‘끝세금’이 아니라 선납세금이에요. 2026년 소득은 내년 5월(5.1~5.31)에 종합소득세로 최종 정산합니다. 2027.1.1 이후 ‘지급분’부터 2.2%(소득세 2%+지방소득세 0.2%)로 인하되며, 기준은 일한 날이 아니라 받는 날이에요(의료보건용역·보험설계사 등 제외). 사업자등록이 없어도 실제 업무 지출이면 개인카드 전표·현금영수증으로 경비 입증 가능하니 ‘업무 전용 카드 1장’을 정하고 영수증을 모아두세요. 간편장부 대상(인적용역은 직전연도 수입 7,500만원 미만, 전문직 제외)이라면 장부로 경비를 챙기면 유리해요.",
+    "hashtags": [
+      "#세금",
+      "#프리랜서",
+      "#N잡",
+      "#부업",
+      "#원천징수",
+      "#3점3퍼",
+      "#2점2퍼",
+      "#종합소득세",
+      "#지방소득세",
+      "#간편장부",
+      "#업무용카드",
+      "#현금영수증",
+      "#환급",
+      "#세무팁",
+      "#2026세금",
+      "#2027세율",
+      "#호두세무회계",
+      "#인적용역",
+      "#사업소득"
+    ],
+    "threads": "프리랜서 원천세는 선납세금입니다. 2027.1.1 이후 ‘지급분’부터 2.2%(2%+0.2%)로 바뀌고 기준은 일한 날이 아니라 받는 날이에요(의료보건용역·보험설계사 등 제외). 2026년 소득은 내년 5월(5.1~5.31)에 최종 정산! 지금부터 증빙을 모아두세요.",
+    "sources": [
+      {
+        "name": "국세청 개인신고안내 > 종합소득세 > 신고납부기한",
+        "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2225&cntntsId=7665"
+      },
+      {
+        "name": "소득세법 제129조 제1항 제3호(원천징수세율)",
+        "url": "https://www.law.go.kr/법령/소득세법/제129조"
+      },
+      {
+        "name": "소득세법 제70조(종합소득 과세표준 확정신고)",
+        "url": "https://www.law.go.kr/법령/소득세법/제70조"
+      },
+      {
+        "name": "소득세법 제73조(과세표준확정신고의 예외)",
+        "url": "https://www.law.go.kr/법령/소득세법/제73조"
+      },
+      {
+        "name": "소득세법 제144조의2(과세표준확정신고 예외 사업소득세액의 연말정산)",
+        "url": "https://www.law.go.kr/법령/소득세법/제144조의2"
+      },
+      {
+        "name": "지방세법 제103조의13(개인지방소득세 특별징수)",
+        "url": "https://www.law.go.kr/법령/지방세법/제103조의13"
+      },
+      {
+        "name": "소득세법 일부개정법률(2026.12.2 국회 본회의 통과, 2027.1.1 이후 지급분부터 적용)",
+        "url": "https://likms.assembly.go.kr/bill/main.do"
+      },
+      {
+        "name": "재정경제부 보도자료: 2026년 세제개편안 발표(인적용역 원천세율 인하)",
+        "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000078809&menuNo=4010100"
+      }
+    ],
+    "caution": "2026년 지급분 3.3%, 2027.1.1 이후 지급분 2.2%(의료보건용역·보험설계사 등 제외). 경비율·장부에 따라 환급·추납이 달라지고, 연말정산 대상은 5월 신고 불필요할 수 있어요.",
+    "facts": [
+      "인적용역 원천징수세율: 2026년 지급분 3%(지방세 0.3%), 2027.1.1 이후 지급분 2%(지방세 0.2%)로 인하(소득세법 제129조 제1항 제3호, 지방세법 제103조의13). 단, 의료보건용역과 보험모집·방문판매·음료품배달 등 연말정산 대상 사업소득은 3% 유지.",
+      "세율 적용 기준은 지급일 기준(원천징수는 지급 시 원천징수: 소득세법 제127조, 제129조).",
+      "예시: 100만원 지급 시 2026년 지급분 원천세 33,000원(소득세 30,000+지방세 3,000), 2027.1.1 이후 지급분 22,000원(소득세 20,000+지방세 2,000).",
+      "원천징수세액은 종합소득세 확정신고 시 기납부세액으로 공제(소득세법 제70조 및 국세청 안내).",
+      "2026년 귀속 종합소득세 신고·납부기한은 2027년 5월 1일~31일(국세청 신고납부기한 안내).",
+      "연말정산 대상 사업소득(보험설계사·방문판매원·음료품배달원 등: 소득세법 제73조, 제144조의2)은 다른 소득이 없으면 5월 확정신고 의무가 없을 수 있음.",
+      "간편장부 대상: 인적용역 등 서비스업은 직전연도 수입 7,500만원 미만(전문직은 복식부기의무자로 간편장부 제외, 소득세법 시행령 관련).",
+      "사업자등록이 없어도 실제 업무 관련 지출이면 카드전표·현금영수증 등으로 경비 입증 가능(국세청 안내)."
+    ],
+    "review_rounds": 4
+  }
+}
