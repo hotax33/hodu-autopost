@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-11",
+  "prefix": "HODU_261211",
+  "topic": "1/31 지급명세서 준비",
+  "images": [
+    "HODU_261211_01.jpg",
+    "HODU_261211_02.jpg",
+    "HODU_261211_03.jpg",
+    "HODU_261211_04.jpg",
+    "HODU_261211_05.jpg",
+    "HODU_261211_06.jpg"
+  ],
+  "instagram_caption": "12월 지금부터 준비하세요. 2026 하반기 근로소득 간이지급명세서(7~12월 지급분)와 12월분 일용근로소득 지급명세서는 2027년 1월 31일까지(해당일이 일요일이면 2월 1일 월요일까지) 제출합니다. 상용은 간이지급, 일용은 일용지급서로 나눠 신고하며 일용 기준은 동일 고용주 3개월 미만(건설공사 종사자는 1년 미만)입니다. 홈택스에서 직접 작성하거나 엑셀로 업로드하고 주민등록번호·지급액 등 필수항목을 정확히 채워주세요.\n\n※ 상용직은 3/10까지 연간 근로소득 지급명세서도 제출. 2027.1 지급분부터 간이지급명세서는 매월 제출 전환 예정이니, 반기 유지 개정안 통과 여부를 확인하세요.\n\n#세금 #지급명세서 #간이지급명세서 #일용근로소득 #근로소득 #알바신고 #원천징수 #홈택스 #인건비 #4대보험 #소상공인 #사장님필수 #급여관리 #세무기한 #국세청 #세무팁 #1월31일 #2월1일 #호두세무회계",
+  "threads_text": "알바·직원 지급명세서는 2027.1.31이 일요일이라 2/1(월)까지입니다. 상용=근로소득 간이지급(7~12월 지급분), 일용=12월분 일용지급서. 일용 기준은 3개월 미만(건설공사 종사자는 1년 미만)도 꼭 확인!\n\n※ 상용직은 3/10까지 연간 근로소득 지급명세서도 제출. 2027.1 지급분부터 간이지급명세서는 매월 제출 전환 예정이니, 반기 유지 개정안 통과 여부를 확인하세요.",
+  "fallback_cards": [],
+  "script": {
+    "topic": "1/31 지급명세서 준비",
+    "title": "알바·직원 지급명세서 1/31(휴일 2/1) 마감 체크리스트",
+    "panels": [
+      {
+        "design": "headline inside a big calendar page with a green ribbon and yellow sticky note",
+        "scene": "The accountant points to a wall calendar flipped to January with 31 circled; Hodu holds a small envelope labeled '지급명세서', both looking alert.",
+        "title": "1/31 지급명세서?",
+        "accent": "blue",
+        "lines": [
+          "알바·직원 신고,",
+          "무엇을, 어떻게?",
+          "**오늘부터 준비!**"
+        ]
+      },
+      {
+        "design": "two-column table: green label pills on the left, yellow value pills on the right",
+        "scene": "Accountant shows a split board: left '상용근로', right '일용근로'; Hodu tilts head with a question mark bubble.",
+        "title": "누가 무엇 내나요",
+        "accent": "green",
+        "lines": [
+          "상용=간이지급",
+          "일용=일용지급서",
+          "**일용: 3월 미만(건설 1년)**"
+        ]
+      },
+      {
+        "design": "red deadline stamp over a large flip calendar with a clock icon",
+        "scene": "Accountant stamps 'DEADLINE' on Jan 31; Hodu holds a small note that says '휴일→2/1'.",
+        "title": "제출 기한은 1/31",
+        "accent": "red",
+        "lines": [
+          "근로(7~12지급):1/31",
+          "일용(12월분):1/31",
+          "**휴일이면 2/1**"
+        ]
+      },
+      {
+        "design": "step-by-step flow with rightward arrows and small app window thumbnails",
+        "scene": "Accountant shows a laptop with the Hometax menu path highlighted; Hodu clicks an '엑셀 업로드' button.",
+        "title": "제출 방법·경로",
+        "accent": "green",
+        "lines": [
+          "홈택스>지급명세서",
+          "직접작성·엑셀",
+          "**주민번호·지급액 필수**"
+        ]
+      },
+      {
+        "design": "split-screen comparison cards with blue and green badges",
+        "scene": "Left card '상용 A' with a 7~12 month payout strip; right card '일용 B' with 5 pay stamps; the accountant gives a thumbs up.",
+        "title": "사례로 빠른 판별",
+        "accent": "blue",
+        "lines": [
+          "A상용: 7~12월 지급분",
+          "B일용: 12월 5일 근무",
+          "**둘 다 1/31 제출**"
+        ]
+      },
+      {
+        "design": "checklist with green check icons and a yellow highlight bar for the last item",
+        "scene": "Accountant holds a clipboard checklist; Hodu ticks boxes eagerly; a small alert bell icon on the side.",
+        "title": "한 번에 체크!",
+        "accent": "green",
+        "lines": [
+          "대상확인→자료수집",
+          "기한·전송 재확인",
+          "**놓치면 가산세 위험**"
+        ]
+      }
+    ],
+    "instagram": "12월 지금부터 준비하세요. 2026 하반기 근로소득 간이지급명세서(7~12월 지급분)와 12월분 일용근로소득 지급명세서는 2027년 1월 31일까지(해당일이 일요일이면 2월 1일 월요일까지) 제출합니다. 상용은 간이지급, 일용은 일용지급서로 나눠 신고하며 일용 기준은 동일 고용주 3개월 미만(건설공사 종사자는 1년 미만)입니다. 홈택스에서 직접 작성하거나 엑셀로 업로드하고 주민등록번호·지급액 등 필수항목을 정확히 채워주세요.",
+    "hashtags": [
+      "#세금",
+      "#지급명세서",
+      "#간이지급명세서",
+      "#일용근로소득",
+      "#근로소득",
+      "#알바신고",
+      "#원천징수",
+      "#홈택스",
+      "#인건비",
+      "#4대보험",
+      "#소상공인",
+      "#사장님필수",
+      "#급여관리",
+      "#세무기한",
+      "#국세청",
+      "#세무팁",
+      "#1월31일",
+      "#2월1일",
+      "#호두세무회계"
+    ],
+    "threads": "알바·직원 지급명세서는 2027.1.31이 일요일이라 2/1(월)까지입니다. 상용=근로소득 간이지급(7~12월 지급분), 일용=12월분 일용지급서. 일용 기준은 3개월 미만(건설공사 종사자는 1년 미만)도 꼭 확인!",
+    "sources": [
+      {
+        "name": "국세청 안내 - 간이지급명세서(근로소득) 제출기한 적용 사례",
+        "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=40678&cntntsId=239032"
+      },
+      {
+        "name": "국가법령정보센터 - 소득세법 제164조(지급명세서의 제출)",
+        "url": "https://www.law.go.kr/법령/소득세법/제164조"
+      },
+      {
+        "name": "국가법령정보센터 - 소득세법 제164조의3(간이지급명세서의 제출 등)",
+        "url": "https://www.law.go.kr/법령/소득세법/제164조의3"
+      },
+      {
+        "name": "국가법령정보센터 - 소득세법 제81조의11(지급명세서 관련 가산세)",
+        "url": "https://www.law.go.kr/법령/소득세법/제81조의11"
+      },
+      {
+        "name": "국가법령정보센터 - 소득세법 시행령 제20조(일용근로자 정의)",
+        "url": "https://www.law.go.kr/법령/소득세법시행령/제20조"
+      },
+      {
+        "name": "국가법령정보센터 - 국세기본법 제5조(기한의 특례)",
+        "url": "https://www.law.go.kr/법령/국세기본법/제5조"
+      }
+    ],
+    "caution": "상용직은 3/10까지 연간 근로소득 지급명세서도 제출. 2027.1 지급분부터 간이지급명세서는 매월 제출 전환 예정이니, 반기 유지 개정안 통과 여부를 확인하세요.",
+    "facts": [
+      "근로소득 간이지급명세서 제출 대상·주기는 소득세법 제164조의3에 따르며 하반기(7~12월 지급분)는 다음 해 1월 31일까지 제출.",
+      "2026 하반기분 간이지급명세서는 2027.1.31이 기한이며, 해당일이 휴일이면 다음 영업일(2027.2.1)로 연장 — 국세기본법 제5조.",
+      "일용근로소득 지급명세서는 지급일이 속하는 달의 다음 달 말일까지 제출(12월분→다음 해 1/31) — 소득세법 제164조 제1항 단서.",
+      "일용근로자란 동일 고용주에게 3월 이상 계속 고용되지 않은 자(건설공사 종사자는 1년) — 소득세법 시행령 제20조.",
+      "미제출·지연제출·불명확 제출 시 지급명세서 관련 가산세 부과 — 소득세법 제81조의11.",
+      "상용 근로소득에 대한 연간 지급명세서는 다음 해 3월 10일까지 별도 제출 — 소득세법 제164조 제1항 본문.",
+      "간이지급명세서는 2027년 1월 지급분부터 매월 제출로 전환 예정 — 국세청 '제출기한 적용 사례' 안내."
+    ],
+    "review_rounds": 3
+  }
+}
