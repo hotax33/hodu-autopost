@@ -160,13 +160,33 @@ def make_cards(script: dict, style_md: str, out_dir, prefix: str, band) -> tuple
     return pngs, jpgs, used_fallback
 
 
+def _clean(text: str) -> str:
+    return " ".join(str(text or "").replace("**", "").split())
+
+
 def captions(script: dict) -> tuple[str, str]:
-    hashtags = " ".join(script.get("hashtags", [])[:30])
-    caution = f"※ {script['caution']}" if script.get("caution") else ""
-    instagram = "\n\n".join(x for x in (script["instagram"], caution, hashtags) if x)[:2200]
-    threads = "\n\n".join(x for x in (script["threads"], caution) if x)
+    """짧은 블록을 빈 줄로 나눠 읽기 쉬운 게시글로 조립한다."""
+    post = script.get("post") or {}
+    hook = _clean(post.get("hook"))
+    summary = _clean(post.get("summary"))
+    points = [_clean(p) for p in post.get("points", []) if _clean(p)][:3]
+    closing = _clean(post.get("closing"))
+    caution = f"※ {_clean(script['caution'])}" if script.get("caution") else ""
+    tags = [t if t.startswith("#") else f"#{t}" for t in (_clean(t).replace(" ", "") for t in script.get("hashtags", [])) if t]
+    hashtags = " ".join(tags[:8])
+
+    if not (hook or points):  # 예전 형식 대본
+        body_ig = [_clean(script.get("instagram"))]
+        body_th = [_clean(script.get("threads"))]
+    else:
+        point_block = "\n".join(f"✔️ {p}" for p in points)
+        body_ig = [hook, summary, point_block, closing]
+        body_th = [hook, point_block, closing]
+
+    instagram = "\n\n".join(x for x in (*body_ig, caution, hashtags) if x)[:2200]
+    threads = "\n\n".join(x for x in (*body_th, caution) if x)
     if len(threads) > 500:
-        threads = script["threads"][:500]
+        threads = "\n\n".join(x for x in body_th if x)[:500]
     return instagram, threads
 
 

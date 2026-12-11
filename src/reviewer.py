@@ -33,14 +33,14 @@ SNS에 올라갈 세금 정보 웹툰 대본을 게시 전에 검수합니다. �
   캡션의 단정적 어투 완화 등.
 카드 한 장에는 15자 안팎 1~3줄만 들어가므로 모든 예외를 카드 본문에 넣으라고 요구하지 마세요.
 중요한 예외가 caution에 들어 있으면 카드 본문에서 빠진 것은 minor입니다.
-caution은 SNS 캡션에 붙는 1~2문장(150자 이내)이라 세부 예외를 모두 담을 수 없습니다. 가장 중요한 예외 1~2개만 요구하고,
+caution은 SNS 캡션에 붙는 한 문장(80자 이내)이라 세부 예외를 모두 담을 수 없습니다. 가장 중요한 예외 1~2개만 요구하고,
 caution이 너무 길면 줄이라고 지적하세요.
 
 이전 검수 의견이 함께 주어지면, 그 의견이 반영됐는지부터 확인하세요. 반영됐다면 같은 부분을 다시 문제 삼지 말고,
 새로 찾은 문제는 정말 critical한 것만 critical로 표시하세요. 검수가 끝없이 이어지지 않게 하는 것도 중요합니다.
 
 검수가 끝나면 마지막에 아래 형식의 JSON을 ```json 코드 블록 하나로 출력하세요.
-{"verdict": "pass" 또는 "fail", "issues": [{"severity": "critical" 또는 "minor", "where": "카드 번호 또는 instagram/threads/sources/caution","problem": "무엇이 틀렸는지", "correction": "올바른 내용과 근거"}]}
+{"verdict": "pass" 또는 "fail", "issues": [{"severity": "critical" 또는 "minor", "where": "카드 번호 또는 post/sources/caution","problem": "무엇이 틀렸는지", "correction": "올바른 내용과 근거"}]}
 critical 문제가 하나도 없으면 pass입니다(minor가 있어도 pass)."""
 
 IMAGE_REVIEW_SCHEMA = {
