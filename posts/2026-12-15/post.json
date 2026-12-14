@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-15",
+  "prefix": "HODU_261215",
+  "topic": "12월 자동차세",
+  "images": [
+    "HODU_261215_01.jpg",
+    "HODU_261215_02.jpg",
+    "HODU_261215_03.jpg",
+    "HODU_261215_04.jpg",
+    "HODU_261215_05.jpg",
+    "HODU_261215_06.jpg"
+  ],
+  "instagram_caption": "자동차세 고지서 왔나요? 🚗\n\n12월 자동차세 2기분 납부기간입니다.\n\n✔️ 12/16~12/31 납부\n✔️ 12/1 소유자가 대상\n✔️ 2,000cc 2년↓ 26만원\n\n기한 전 위택스에서 확인하세요.\n\n※ 차령경감·연납·매매/폐차 이력에 따라 실제 고지세액은 달라질 수 있습니다.\n\n#자동차세 #12월자동차세 #위택스 #지방세 #생활속세금 #세금상식 #호두세무회계",
+  "threads_text": "자동차세 고지서 왔나요? 🚗\n\n✔️ 12/16~12/31 납부\n✔️ 12/1 소유자가 대상\n✔️ 2,000cc 2년↓ 26만원\n\n기한 전 위택스에서 확인하세요.\n\n※ 차령경감·연납·매매/폐차 이력에 따라 실제 고지세액은 달라질 수 있습니다.",
+  "fallback_cards": [],
+  "script": {
+    "topic": "12월 자동차세",
+    "title": "12월 자동차세 2기분 납부 체크",
+    "panels": [
+      {
+        "design": "cover card with a big blue question mark, calendar icon, and rounded speech bubbles",
+        "scene": "The tax accountant points to a December calendar marked 16 to 31, while Hodu holds a car tax bill with a surprised face.",
+        "title": "자동차세 왔나요?",
+        "accent": "blue",
+        "lines": [
+          "12월은 2기분",
+          "차 있으면 확인",
+          "**기한 놓치지 마세요**"
+        ]
+      },
+      {
+        "design": "horizontal timeline bar from Dec 16 to Dec 31 with blue date badges",
+        "scene": "The accountant places two date flags on a timeline, and Hodu drives a tiny toy car along the dates.",
+        "title": "언제 내나요",
+        "accent": "blue",
+        "lines": [
+          "2026년 2기분",
+          "12/16~12/31",
+          "**위택스 납부 가능**"
+        ]
+      },
+      {
+        "design": "green ID-card style layout showing owner, tax period, and daily split icons",
+        "scene": "The accountant checks a vehicle registration document, while Hodu stamps an owner label on a small car.",
+        "title": "누가 내나요",
+        "accent": "green",
+        "lines": [
+          "12/1 등록원부",
+          "소유자에게 부과",
+          "매매·폐차 일할"
+        ]
+      },
+      {
+        "design": "three-row rate table with green labels and yellow number pills",
+        "scene": "The accountant writes engine sizes on a board, and Hodu stacks three engine-shaped blocks labeled 1000, 1600, over.",
+        "title": "비영업 승용차 세율",
+        "accent": "green",
+        "lines": [
+          "1,000cc↓ 80원/cc",
+          "1,600cc↓ 140원/cc",
+          "초과 200원/cc"
+        ]
+      },
+      {
+        "design": "blue calculator card with a large equation and a highlighted final amount",
+        "scene": "The accountant taps a calculator showing 260000, and Hodu holds a yellow receipt beside a 2000cc car icon. A small caption says full-year ownership basis.",
+        "title": "계산 예시",
+        "accent": "blue",
+        "lines": [
+          "2,000cc·2년이내",
+          "세금40만+교육세12만",
+          "**2기분 260,000원**"
+        ]
+      },
+      {
+        "design": "final checklist with three check boxes, green check icons, and one yellow highlight strip",
+        "scene": "The accountant and Hodu review a checklist together, with a laptop open to Wetax and a small alarm clock.",
+        "title": "마지막 체크",
+        "accent": "green",
+        "lines": [
+          "연납자는 고지 없음",
+          "연10만원↓면",
+          "**6월 1년치 일괄**"
+        ]
+      }
+    ],
+    "post": {
+      "hook": "자동차세 고지서 왔나요? 🚗",
+      "summary": "12월 자동차세 2기분 납부기간입니다.",
+      "points": [
+        "12/16~12/31 납부",
+        "12/1 소유자가 대상",
+        "2,000cc 2년↓ 26만원"
+      ],
+      "closing": "기한 전 위택스에서 확인하세요."
+    },
+    "hashtags": [
+      "#자동차세",
+      "#12월자동차세",
+      "#위택스",
+      "#지방세",
+      "#생활속세금",
+      "#세금상식",
+      "#호두세무회계"
+    ],
+    "sources": [
+      {
+        "name": "국가법령정보센터 지방세법",
+        "url": "https://www.law.go.kr/법령/지방세법"
+      },
+      {
+        "name": "위택스 지방세 납부 안내",
+        "url": "https://www.wetax.go.kr/main/"
+      }
+    ],
+    "caution": "차령경감·연납·매매/폐차 이력에 따라 실제 고지세액은 달라질 수 있습니다.",
+    "facts": [
+      "자동차세 소유분은 제1기분 6/16~6/30, 제2기분 12/16~12/31에 징수합니다(지방세법 제128조).",
+      "제2기분 자동차세는 7월부터 12월까지의 기간분입니다(지방세법 제128조).",
+      "자동차세 납세의무자는 자동차등록원부상 소유자입니다(지방세법 제125조).",
+      "자동차를 양도·말소한 경우 보유기간에 따라 일할계산합니다(지방세법 제130조).",
+      "비영업용 승용자동차 세율은 1,000cc 이하 80원/cc, 1,600cc 이하 140원/cc, 1,600cc 초과 200원/cc입니다(지방세법 제127조).",
+      "비영업용 승용자동차의 자동차세에는 자동차세액의 30% 지방교육세가 함께 부과됩니다(지방세법 제151조).",
+      "2,000cc·차령 2년 이내 승용차를 1년 내내 보유한 경우 연 자동차세는 2,000cc×200원=400,000원, 지방교육세는 120,000원, 연 합계 520,000원으로 2기분은 260,000원입니다(지방세법 제127조·제128조·제151조).",
+      "비영업용 승용자동차는 차령 3년차부터 매년 5%씩, 최대 50%까지 경감됩니다(지방세법 제127조).",
+      "해당 연도 자동차세액이 10만원 이하이면 지방자치단체가 제1기분 부과 때 전액을 부과·징수할 수 있습니다(지방세법 제128조 제4항).",
+      "자동차세를 연납한 경우 이미 납부한 기간의 정기분 고지는 나오지 않습니다(지방세법 제128조, 위택스 자동차세 연납 안내)."
+    ],
+    "review_rounds": 2
+  }
+}
