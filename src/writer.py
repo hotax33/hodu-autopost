@@ -1,11 +1,25 @@
 """GPT로 6컷 대본을 쓰고, 피드백을 받으면 고친다."""
 import json
+import re
 
-from openai import OpenAI
+from openai import NotFoundError, OpenAI
 
-from .common import PANEL_COUNT, env
+from .common import PANEL_COUNT, env, log
 
-TEXT_MODEL = env("OPENAI_TEXT_MODEL", "gpt-5")
+TEXT_MODEL = env("OPENAI_TEXT_MODEL")  # 비워 두면 쓸 수 있는 최신 GPT 모델을 자동 선택
+_PLAIN_GPT = re.compile(r"^gpt-(\d+)(?:\.(\d+))?$")  # gpt-5, gpt-5.2 같은 기본 모델 (mini·nano·날짜 붙은 것 제외)
+
+
+def latest_text_model(client: OpenAI, exclude: str = "") -> str:
+    """이 키로 쓸 수 있는 가장 새 기본 GPT 모델 이름."""
+    found = []
+    for m in client.models.list():
+        hit = _PLAIN_GPT.match(m.id)
+        if hit and m.id != exclude:
+            found.append(((int(hit.group(1)), int(hit.group(2) or 0)), m.id))
+    if not found:
+        raise RuntimeError("쓸 수 있는 GPT 글쓰기 모델을 찾지 못했습니다.")
+    return max(found)[1]
 
 FORMAT_GUIDE = f"""
 반드시 아래 JSON 형식 하나만 출력하세요. 다른 설명은 쓰지 마세요.
@@ -43,6 +57,8 @@ panels는 정확히 {PANEL_COUNT}개여야 합니다. hashtags는 6~8개.
 class Writer:
     def __init__(self, style: str):
         self.client = OpenAI()
+        self.model = TEXT_MODEL or latest_text_model(self.client)
+        log(f"글쓰기 모델: {self.model}")
         self.messages = [
             {
                 "role": "system",
@@ -53,13 +69,22 @@ class Writer:
             }
         ]
 
-    def _ask(self, content: str) -> dict:
-        self.messages.append({"role": "user", "content": content})
-        resp = self.client.chat.completions.create(
-            model=TEXT_MODEL,
+    def _complete(self):
+        return self.client.chat.completions.create(
+            model=self.model,
             messages=self.messages,
             response_format={"type": "json_object"},
         )
+
+    def _ask(self, content: str) -> dict:
+        self.messages.append({"role": "user", "content": content})
+        try:
+            resp = self._complete()
+        except NotFoundError:  # 모델이 없어졌으면 최신 모델로 바꿔 한 번 더
+            old = self.model
+            self.model = latest_text_model(self.client, exclude=old)
+            log(f"{old} 모델을 쓸 수 없어 {self.model}(으)로 바꿉니다.")
+            resp = self._complete()
         text = resp.choices[0].message.content
         self.messages.append({"role": "assistant", "content": text})
         script = json.loads(text)
