@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-16",
+  "prefix": "HODU_261216",
+  "topic": "해외주식 양도세",
+  "images": [
+    "HODU_261216_01.jpg",
+    "HODU_261216_02.jpg",
+    "HODU_261216_03.jpg",
+    "HODU_261216_04.jpg",
+    "HODU_261216_05.jpg",
+    "HODU_261216_06.jpg"
+  ],
+  "instagram_caption": "해외주식, 연말 매도 전💸\n\n결제일·RIA 특례까지 확인하세요\n\n✔️ 기본공제 연 250만원\n✔️ 세율 22%(지방세 포함)\n✔️ RIA 최대 5천만원\n\n내년 5월 신고도 챙기세요\n\n※ 250만원·RIA 공제, 미국 12/29 귀속은 요건·증권사별 확인이 필요합니다.\n\n#해외주식 #양도소득세 #미국주식 #RIA #금융투자 #연말절세 #호두세무회계",
+  "threads_text": "해외주식, 연말 매도 전💸\n\n✔️ 기본공제 연 250만원\n✔️ 세율 22%(지방세 포함)\n✔️ RIA 최대 5천만원\n\n내년 5월 신고도 챙기세요\n\n※ 250만원·RIA 공제, 미국 12/29 귀속은 요건·증권사별 확인이 필요합니다.",
+  "fallback_cards": [],
+  "script": {
+    "topic": "해외주식 양도세",
+    "title": "연말 해외주식 매도 전 양도세 체크",
+    "panels": [
+      {
+        "design": "cover card with a large blue question mark bubble and small calendar icons around the title",
+        "scene": "The accountant holds a December calendar and points at overseas stock app screens, while Hodu looks worried holding a sell button sign.",
+        "title": "연말 해외주식?",
+        "accent": "blue",
+        "lines": [
+          "팔기 전 잠깐",
+          "양도세 체크",
+          "**결제일 보세요**"
+        ]
+      },
+      {
+        "design": "blue calculator card with three stacked number boxes and a yellow final tax box",
+        "scene": "The accountant uses a calculator, while Hodu cheers next to floating numbers and stock chart arrows.",
+        "title": "세금 계산법",
+        "accent": "blue",
+        "lines": [
+          "2026 결제분",
+          "이익600 손실100",
+          "공제 250만원",
+          "세금 55만원"
+        ]
+      },
+      {
+        "design": "two-column profit and loss scale graphic with green check icons",
+        "scene": "Hodu balances two baskets labeled gain and loss, while the accountant smiles and gives a thumbs up.",
+        "title": "손실 통산",
+        "accent": "green",
+        "lines": [
+          "같은 해 결제분",
+          "손익 통산 가능",
+          "**해 넘기면 불가**"
+        ]
+      },
+      {
+        "design": "red warning strip headline with a settlement-date calendar highlighted in yellow",
+        "scene": "The accountant rings a small warning bell beside a calendar, and Hodu points at a circled settlement date.",
+        "title": "미국 결제일",
+        "accent": "red",
+        "lines": [
+          "2026 귀속은",
+          "현지 12/29까지",
+          "국내 12/31 결제",
+          "**공지 확인**"
+        ]
+      },
+      {
+        "design": "special tax benefit card with a green account passbook icon, red condition tags, and yellow limit badge",
+        "scene": "The accountant shows a RIA account booklet, while Hodu moves a stock certificate arrow toward a Korean market chart.",
+        "title": "RIA 특례",
+        "accent": "red",
+        "lines": [
+          "2025.12.23전",
+          "RIA매도→국내",
+          "5천만 한도",
+          "**8~12월 50%**"
+        ]
+      },
+      {
+        "design": "final checklist with green checkboxes and a small save-folder icon at the bottom",
+        "scene": "The accountant hands Hodu a checklist folder labeled 2027 May, and Hodu stamps it with a big green check.",
+        "title": "마감 체크",
+        "accent": "green",
+        "lines": [
+          "손익 자료 저장",
+          "결제일 확인",
+          "RIA 요건 확인",
+          "**2027.5 신고**"
+        ]
+      }
+    ],
+    "post": {
+      "hook": "해외주식, 연말 매도 전💸",
+      "summary": "결제일·RIA 특례까지 확인하세요",
+      "points": [
+        "기본공제 연 250만원",
+        "세율 22%(지방세 포함)",
+        "RIA 최대 5천만원"
+      ],
+      "closing": "내년 5월 신고도 챙기세요"
+    },
+    "hashtags": [
+      "#해외주식",
+      "#양도소득세",
+      "#미국주식",
+      "#RIA",
+      "#금융투자",
+      "#연말절세",
+      "#호두세무회계"
+    ],
+    "sources": [
+      {
+        "name": "국세청 해외주식 양도소득세 안내",
+        "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2312&cntntsId=7711"
+      },
+      {
+        "name": "국가법령정보센터 소득세법",
+        "url": "https://www.law.go.kr/법령/소득세법"
+      },
+      {
+        "name": "국가법령정보센터 지방세법 제103조의3",
+        "url": "https://www.law.go.kr/법령/지방세법/제103조의3"
+      },
+      {
+        "name": "국가법령정보센터 조세특례제한법",
+        "url": "https://www.law.go.kr/법령/조세특례제한법"
+      }
+    ],
+    "caution": "250만원·RIA 공제, 미국 12/29 귀속은 요건·증권사별 확인이 필요합니다.",
+    "facts": [
+      "해외주식 양도소득은 양도소득세 과세대상이며, 근거는 소득세법 제94조 및 국세청 해외주식 양도소득세 안내입니다.",
+      "해외주식 양도소득세는 같은 과세기간 결제분의 양도차익과 양도차손을 통산해 계산하며, 근거는 소득세법 제102조 및 국세청 안내입니다.",
+      "양도소득 기본공제는 연 250만원이며, 근거는 소득세법 제103조 및 국세청 해외주식 양도소득세 안내입니다.",
+      "해외주식 양도소득세율은 국세 20%이고 지방소득세는 양도소득세액의 10%로, 합산 22%이며 근거는 소득세법 제104조 및 지방세법 제103조의3입니다.",
+      "2026년에 결제된 해외주식 양도분은 2027년 5월 양도소득세 확정신고·납부 대상이며, 근거는 소득세법 제110조 및 국세청 안내입니다.",
+      "해외주식 귀속연도는 매매주문일이 아니라 대금 결제일 기준으로 판단하며, 근거는 국세청 해외주식 양도소득세 안내입니다.",
+      "주요 증권사 공지 기준 2026년 미국주식은 현지 12월 29일 화요일 매도분까지 국내 결제일이 12월 31일로 2026년 귀속됩니다.",
+      "예시 세금 55만원은 이익 600만원에서 손실 100만원과 기본공제 250만원을 뺀 250만원에 22%를 곱한 금액입니다.",
+      "국내시장 복귀계좌(RIA) 특례는 2025년 12월 23일 이전 보유 해외주식을 RIA에서 매도 후 국내 투자하는 등 요건을 충족할 때 적용되며, 근거는 2026년 개정 조세특례제한법입니다.",
+      "RIA 특례는 매도금액 5천만원 한도로 공제하며 2026년 8월부터 12월 결제분은 50% 적용된다는 내용으로, 근거는 2026년 개정 조세특례제한법입니다."
+    ],
+    "review_rounds": 2
+  }
+}
