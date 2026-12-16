@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-17",
+  "prefix": "HODU_261217",
+  "topic": "기한 후 신고",
+  "images": [
+    "HODU_261217_01.jpg",
+    "HODU_261217_02.jpg",
+    "HODU_261217_03.jpg",
+    "HODU_261217_04.jpg",
+    "HODU_261217_05.jpg",
+    "HODU_261217_06.jpg"
+  ],
+  "instagram_caption": "신고기한 놓쳤나요? ⏰\n\n결정 전 기한 후 신고로 가산세를 줄일 수 있어요.\n\n✔️ 일반 무신고 20%\n✔️ 26년 1개월 50%\n✔️ 27년 1주일 75%\n\n놓쳤다면 오늘 바로 확인하세요.\n\n※ 결정 인지 신고·납부지연은 감면 제외, 27년 1주 75%는 공포 확인.\n\n#세금 #세무절차 #가산세 #기한후신고 #납부지연가산세 #홈택스 #개인사업자 #호두세무회계",
+  "threads_text": "신고기한 놓쳤나요? ⏰\n\n✔️ 일반 무신고 20%\n✔️ 26년 1개월 50%\n✔️ 27년 1주일 75%\n\n놓쳤다면 오늘 바로 확인하세요.\n\n※ 결정 인지 신고·납부지연은 감면 제외, 27년 1주 75%는 공포 확인.",
+  "fallback_cards": [],
+  "script": {
+    "topic": "기한 후 신고",
+    "title": "신고기한 놓쳤다면? 기한 후 신고로 가산세 줄이기",
+    "panels": [
+      {
+        "design": "cover card with a large blue question mark, a missed-deadline calendar, and a rounded speech bubble headline",
+        "scene": "The accountant holds a December calendar with a red circled missed deadline, while Hodu gasps and drops a small tax receipt.",
+        "title": "신고 놓쳤나요?",
+        "accent": "blue",
+        "lines": [
+          "기한이 지나도",
+          "끝난 게 아니에요",
+          "**기한 후 신고!**"
+        ]
+      },
+      {
+        "design": "horizontal timeline with a green safe zone and a red decision-notice stop sign",
+        "scene": "The accountant points to a timeline ending at a red notice envelope, while Hodu runs with documents before the stop sign.",
+        "title": "아직 가능",
+        "accent": "green",
+        "lines": [
+          "법정기한 뒤",
+          "결정 통지 전까지",
+          "**신고 가능해요**"
+        ]
+      },
+      {
+        "design": "red warning board with two penalty rate blocks and a small calculator icon",
+        "scene": "The accountant writes 20% and 40% on a whiteboard, while Hodu holds a calculator with a worried expression.",
+        "title": "가산세 기본",
+        "accent": "red",
+        "lines": [
+          "일반 무신고 20%",
+          "부정 무신고 40%",
+          "**지연 1일 0.022%**"
+        ]
+      },
+      {
+        "design": "green discount ladder with three steps and a small red 2027 update badge",
+        "scene": "Hodu climbs a three-step ladder marked 1개월, 3개월, 6개월, while the accountant points to a new 2027 badge.",
+        "title": "감면 구간",
+        "accent": "green",
+        "lines": [
+          "26년 1개월 50%",
+          "3개월 30%·6개월 20%",
+          "**27년 1주 75% 예정**"
+        ]
+      },
+      {
+        "design": "blue calculator card with stacked number chips and a yellow total penalty result bar",
+        "scene": "The accountant taps a large calculator showing 1000000 and 60 days, while Hodu counts coins beside a neat receipt pile.",
+        "title": "예시 계산",
+        "accent": "blue",
+        "lines": [
+          "세액 100만원",
+          "60일 뒤 신고",
+          "**가산세 153,200원**"
+        ]
+      },
+      {
+        "design": "final checklist with three green check boxes and a yellow action ribbon at the bottom",
+        "scene": "The accountant and Hodu sit at a laptop showing a tax filing screen, checking off 신고, 납부, 확인 together.",
+        "title": "오늘 체크",
+        "accent": "green",
+        "lines": [
+          "결정 전 신고",
+          "세금 함께 납부",
+          "**오늘 홈택스 확인**"
+        ]
+      }
+    ],
+    "post": {
+      "hook": "신고기한 놓쳤나요? ⏰",
+      "summary": "결정 전 기한 후 신고로 가산세를 줄일 수 있어요.",
+      "points": [
+        "일반 무신고 20%",
+        "26년 1개월 50%",
+        "27년 1주일 75%"
+      ],
+      "closing": "놓쳤다면 오늘 바로 확인하세요."
+    },
+    "hashtags": [
+      "#세금",
+      "#세무절차",
+      "#가산세",
+      "#기한후신고",
+      "#납부지연가산세",
+      "#홈택스",
+      "#개인사업자",
+      "#호두세무회계"
+    ],
+    "sources": [
+      {
+        "name": "국가법령정보센터 국세기본법",
+        "url": "https://www.law.go.kr/법령/국세기본법"
+      },
+      {
+        "name": "국가법령정보센터 국세기본법 시행령",
+        "url": "https://www.law.go.kr/법령/국세기본법시행령"
+      },
+      {
+        "name": "국세청 26년 납부지연가산세 개정 안내",
+        "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2207&bbsId=1011&nttSn=1352858"
+      }
+    ],
+    "caution": "결정 인지 신고·납부지연은 감면 제외, 27년 1주 75%는 공포 확인.",
+    "facts": [
+      "기한 후 신고는 법정신고기한까지 과세표준신고서를 제출하지 않은 자가 세무서장의 결정 통지 전까지 할 수 있음: 국세기본법 제45조의3 제1항",
+      "일반 무신고가산세는 무신고납부세액의 20%를 기본으로 함: 국세기본법 제47조의2",
+      "부정행위로 무신고한 경우 무신고가산세는 40%를 기본으로 함: 국세기본법 제47조의2",
+      "2026년 현재 기한 후 신고 시 무신고가산세 감면은 1개월 이내 50%, 1개월 초과 3개월 이내 30%, 3개월 초과 6개월 이내 20%임: 국세기본법 제48조 제2항 제2호",
+      "2027년 1월 1일 이후 기한 후 신고분부터 법정신고기한 후 1주일 이내 신고 시 무신고가산세 75% 감면 구간이 신설될 예정이므로 공포 법령 확인이 필요함: 국세기본법 제48조 제2항 제2호 개정",
+      "세무서장이 결정할 것을 미리 알고 기한 후 신고한 경우 가산세 감면이 제외될 수 있음: 국세기본법 제48조 제2항 단서",
+      "기한 후 신고와 함께 고지 전 자진 납부하는 경우 납부지연가산세는 1일 0.022%를 적용함: 국세기본법 제47조의4 제1항 제1호, 국세기본법 시행령 제27조의4",
+      "2026년 7월 1일 이후 지정납부기한이 도래하는 분부터 지정납부기한 경과 시 3%가 적용되고, 체납액 150만원 이상은 매월 0.67%가 추가 적용됨: 국세기본법 제47조의4, 국세기본법 시행령 제27조의4",
+      "기한 후 신고 감면은 무신고가산세에 대한 감면이며 납부지연가산세는 감면 대상이 아님: 국세기본법 제48조 제2항, 제47조의4",
+      "예시의 무신고가산세 14만원은 세액 100만원 × 20% × 70%로 계산함: 국세기본법 제47조의2, 제48조 제2항 제2호",
+      "예시의 납부지연가산세 13,200원은 고지 전 자진납부 가정으로 100만원 × 60일 × 0.022%로 계산함: 국세기본법 제47조의4 제1항 제1호, 국세기본법 시행령 제27조의4",
+      "예시의 총 가산세 153,200원은 감면 후 무신고가산세 14만원과 납부지연가산세 13,200원을 합산한 금액임: 국세기본법 제47조의2, 제47조의4, 제48조"
+    ],
+    "review_rounds": 3
+  }
+}
