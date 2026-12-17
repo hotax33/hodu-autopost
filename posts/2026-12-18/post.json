@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-18",
+  "prefix": "HODU_261218",
+  "topic": "중소기업 취업자 감면",
+  "images": [
+    "HODU_261218_01.jpg",
+    "HODU_261218_02.jpg",
+    "HODU_261218_03.jpg",
+    "HODU_261218_04.jpg",
+    "HODU_261218_05.jpg",
+    "HODU_261218_06.jpg"
+  ],
+  "instagram_caption": "중소기업 근로자라면? 💼\n\n요건 맞으면 소득세 감면을 받을 수 있어요.\n\n✔️ 청년 90%·5년\n✔️ 연 200만원 한도\n✔️ 2027 지방근무 우대\n\n회사에 신청서 제출하세요.\n\n※ 2027 지방 근무 우대는 2026년 감면자도 적용, 임원·제외업종은 불가.\n\n#연말정산 #중소기업취업자감면 #소득세감면 #직장인세금 #청년감면 #원천세 #호두세무회계",
+  "threads_text": "중소기업 근로자라면? 💼\n\n✔️ 청년 90%·5년\n✔️ 연 200만원 한도\n✔️ 2027 지방근무 우대\n\n회사에 신청서 제출하세요.\n\n※ 2027 지방 근무 우대는 2026년 감면자도 적용, 임원·제외업종은 불가.",
+  "fallback_cards": [],
+  "script": {
+    "topic": "중소기업 취업자 감면",
+    "title": "중소기업 직장인, 소득세 감면 챙기세요",
+    "panels": [
+      {
+        "design": "cover card with a big blue question mark bubble and small payslip and tax receipt icons",
+        "scene": "The accountant points to a December 2026 calendar while the walnut mascot holds a payslip with a curious face.",
+        "title": "중소기업 감면?",
+        "accent": "blue",
+        "lines": [
+          "중소기업 다니면",
+          "소득세 줄일 기회",
+          "**연말정산 전 확인!**"
+        ]
+      },
+      {
+        "design": "red update ribbon with a 2027 to 2029 timeline and a small official stamp icon",
+        "scene": "The accountant checks an updated law book while the walnut mascot places a red check sticker on it.",
+        "title": "연장·지방우대",
+        "accent": "red",
+        "lines": [
+          "2029년 말까지 연장",
+          "2027 지방 근무 우대",
+          "**개정 조문 확인**"
+        ]
+      },
+      {
+        "design": "three green profile cards stacked vertically with small person icons",
+        "scene": "The walnut mascot points at three ID cards while the accountant smiles with a checklist clipboard.",
+        "title": "대상은 누구",
+        "accent": "green",
+        "lines": [
+          "청년 15~34세",
+          "60세 이상·장애인",
+          "경력단절 근로자"
+        ]
+      },
+      {
+        "design": "two-column table with a small 2026 taxable year label and yellow value pills",
+        "scene": "The accountant writes percentages on a whiteboard while the walnut mascot counts years with its fingers.",
+        "title": "2026 감면폭",
+        "accent": "green",
+        "lines": [
+          "청년 90%·5년",
+          "그 외 70%·3년",
+          "**연 200만원 한도**"
+        ]
+      },
+      {
+        "design": "blue calculator layout with big numbers and a yellow highlighted result box",
+        "scene": "The walnut mascot taps a calculator and the accountant holds a speech bubble showing the capped amount.",
+        "title": "계산 예시",
+        "accent": "blue",
+        "lines": [
+          "소득세 300만원",
+          "청년 90%=270",
+          "**한도로 200만원**"
+        ]
+      },
+      {
+        "design": "final checklist card with green check icons and a yellow action strip at the bottom",
+        "scene": "The accountant hands an application form to the walnut mascot, who stamps it happily beside a laptop.",
+        "title": "회사에 제출",
+        "accent": "green",
+        "lines": [
+          "나이·업종 확인",
+          "신청서 회사 제출",
+          "**개정본 함께 확인**"
+        ]
+      }
+    ],
+    "post": {
+      "hook": "중소기업 근로자라면? 💼",
+      "summary": "요건 맞으면 소득세 감면을 받을 수 있어요.",
+      "points": [
+        "청년 90%·5년",
+        "연 200만원 한도",
+        "2027 지방근무 우대"
+      ],
+      "closing": "회사에 신청서 제출하세요."
+    },
+    "hashtags": [
+      "#연말정산",
+      "#중소기업취업자감면",
+      "#소득세감면",
+      "#직장인세금",
+      "#청년감면",
+      "#원천세",
+      "#호두세무회계"
+    ],
+    "sources": [
+      {
+        "name": "국가법령정보센터 조세특례제한법 제30조",
+        "url": "https://www.law.go.kr/법령/조세특례제한법/제30조"
+      },
+      {
+        "name": "국가법령정보센터 조세특례제한법 시행령 제27조",
+        "url": "https://www.law.go.kr/법령/조세특례제한법시행령/제27조"
+      },
+      {
+        "name": "국세청 중소기업 취업자 소득세 감면제도 안내",
+        "url": "https://www.nts.go.kr/nts/na/ntt/selectNttList.do?mi=2209&bbsId=13294"
+      },
+      {
+        "name": "재정경제부 2026 세제개편안 재경위 전체회의 통과 보도자료",
+        "url": "https://www.moef.go.kr/nw/nes/detailNesDtaView.do?menuNo=4010100"
+      }
+    ],
+    "caution": "2027 지방 근무 우대는 2026년 감면자도 적용, 임원·제외업종은 불가.",
+    "facts": [
+      "중소기업 취업자 소득세 감면은 중소기업에 취업한 청년 등 요건 충족 근로자의 근로소득세를 감면하는 제도다: 조세특례제한법 제30조.",
+      "감면 대상에는 청년, 60세 이상인 사람, 장애인, 경력단절 근로자가 포함된다: 조세특례제한법 제30조 및 조세특례제한법 시행령 제27조 제1항.",
+      "조세특례제한법 시행령 제27조 제1항은 경력단절자를 '제29조의8제2항에 따른 경력단절 근로자'로 규정하며, 2025.3.14. 이후 취업분부터 남성도 요건 충족 시 포함될 수 있다: 조세특례제한법 시행령 제27조 및 부칙.",
+      "청년은 15세 이상 34세 이하로 보며, 병역 이행 기간은 최대 6년까지 연령 계산에서 차감한다: 조세특례제한법 시행령 제27조.",
+      "2026년 귀속 기준 청년의 감면율은 90%, 감면 기간은 취업일부터 5년이 되는 날이 속하는 달까지다: 조세특례제한법 제30조.",
+      "2026년 귀속 기준 60세 이상자·장애인·경력단절 근로자의 감면율은 70%, 감면 기간은 취업일부터 3년이 되는 날이 속하는 달까지다: 조세특례제한법 제30조.",
+      "중소기업 취업자 소득세 감면은 과세기간별 200만원을 한도로 한다: 조세특례제한법 제30조.",
+      "소득세 300만원에 청년 감면율 90%를 적용하면 270만원이나, 연 한도 200만원 때문에 감면세액은 200만원이다: 조세특례제한법 제30조.",
+      "2026.12.2. 국회를 통과한 조세특례제한법 개정안에는 중소기업 취업자 소득세 감면 적용기한을 2029.12.31.까지 연장하는 내용이 포함됐다: 조세특례제한법 일부개정법률안 대안 및 공포 후 조세특례제한법 제30조.",
+      "2027년부터 사업장 소재지의 지방우대지수에 따라 중소기업 취업자 감면기간·감면율을 우대하는 개정 내용이 포함됐다: 2026 세제개편안 재경위 전체회의 통과 보도자료 및 개정 조세특례제한법 제2조·제30조.",
+      "2027년 지방 근무 우대 개정 규정은 2026년 과세기간에 감면을 적용받은 사람에게도 적용되는 경과조치가 포함됐다: 개정 조세특례제한법 부칙.",
+      "근로자는 중소기업 취업자 소득세 감면신청서를 원천징수의무자에게 제출해야 한다: 조세특례제한법 시행령 제27조.",
+      "임원, 최대주주 등의 특수관계인, 일부 제외 업종 등은 감면 대상에서 제외될 수 있다: 조세특례제한법 시행령 제27조."
+    ],
+    "review_rounds": 3
+  }
+}
