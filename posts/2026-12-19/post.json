@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-19",
+  "prefix": "HODU_261219",
+  "topic": "대표 가지급금",
+  "images": [
+    "HODU_261219_01.jpg",
+    "HODU_261219_02.jpg",
+    "HODU_261219_03.jpg",
+    "HODU_261219_04.jpg",
+    "HODU_261219_05.jpg",
+    "HODU_261219_06.jpg"
+  ],
+  "instagram_caption": "대표님 가지급금 있나요? ⚠️\n\n12월 결산 전 이자와 상환계획을 확인하세요.\n\n✔️ 4.6% 선택 땐 3년\n✔️ 1억×4.6%=460만원\n✔️ 이자 안 받으면 상여\n\n저장해 두고 결산 때 확인하세요.\n\n※ 이자를 실제로 받으면 인정이자 과세가 줄고, 4.6% 선택 시 3년 유지해야 합니다.\n\n#세금 #법인세 #가지급금 #대표이사 #법인결산 #인정이자 #호두세무회계",
+  "threads_text": "대표님 가지급금 있나요? ⚠️\n\n✔️ 4.6% 선택 땐 3년\n✔️ 1억×4.6%=460만원\n✔️ 이자 안 받으면 상여\n\n저장해 두고 결산 때 확인하세요.\n\n※ 이자를 실제로 받으면 인정이자 과세가 줄고, 4.6% 선택 시 3년 유지해야 합니다.",
+  "fallback_cards": [],
+  "script": {
+    "topic": "대표 가지급금",
+    "title": "12월 결산 전 대표 가지급금 체크",
+    "panels": [
+      {
+        "design": "cover layout with a large blue question mark bubble and small receipt icons around the headline",
+        "scene": "The tax accountant points at a calendar marked December 31 while the walnut mascot nervously holds a folder labeled CEO loan.",
+        "title": "가지급금 괜찮나?",
+        "accent": "blue",
+        "lines": [
+          "대표가 빌린 돈",
+          "12월 결산 전",
+          "**이자부터 확인!**"
+        ]
+      },
+      {
+        "design": "three stacked rule cards with a small 3-year lock icon on the last yellow strip",
+        "scene": "The accountant writes interest-rate rules on a whiteboard, and the walnut mascot holds a tiny lock labeled 3 years.",
+        "title": "이자율 선택",
+        "accent": "blue",
+        "lines": [
+          "가중평균 원칙",
+          "4.6% 선택 가능",
+          "**선택하면 3년**"
+        ]
+      },
+      {
+        "design": "calculator-style card with big numeric equation in the center and blue accent lines",
+        "scene": "The walnut mascot taps a giant calculator showing 100,000,000 x 4.6%, while the accountant smiles beside it.",
+        "title": "1억 계산",
+        "accent": "blue",
+        "lines": [
+          "4.6% 적용 시",
+          "1억×4.6%",
+          "**1년 460만원**"
+        ]
+      },
+      {
+        "design": "red warning box with a small flow arrow from company loan to disallowed interest",
+        "scene": "The accountant blocks a red arrow labeled loan interest with a stop sign, and the walnut mascot gasps.",
+        "title": "차입금 있다면",
+        "accent": "red",
+        "lines": [
+          "회사 차입금",
+          "관련 지급이자",
+          "**손금불산입 주의**"
+        ]
+      },
+      {
+        "design": "red stamp-style warning headline with a character speech bubble explaining income treatment",
+        "scene": "The accountant stamps WARNING on a document, and the walnut mascot holds a tax bill with surprised eyes.",
+        "title": "이자 안 받으면",
+        "accent": "red",
+        "lines": [
+          "인정이자 익금",
+          "대표 상여 처분",
+          "**소득세도 부담**"
+        ]
+      },
+      {
+        "design": "checklist layout with three green check icons and a yellow highlighted final action strip",
+        "scene": "The accountant and walnut mascot complete a year-end checklist together with documents, contract, and bankbook icons.",
+        "title": "연말 체크",
+        "accent": "green",
+        "lines": [
+          "계약서 작성",
+          "이자 수령 확인",
+          "**결산 전 정리**"
+        ]
+      }
+    ],
+    "post": {
+      "hook": "대표님 가지급금 있나요? ⚠️",
+      "summary": "12월 결산 전 이자와 상환계획을 확인하세요.",
+      "points": [
+        "4.6% 선택 땐 3년",
+        "1억×4.6%=460만원",
+        "이자 안 받으면 상여"
+      ],
+      "closing": "저장해 두고 결산 때 확인하세요."
+    },
+    "hashtags": [
+      "#세금",
+      "#법인세",
+      "#가지급금",
+      "#대표이사",
+      "#법인결산",
+      "#인정이자",
+      "#호두세무회계"
+    ],
+    "sources": [
+      {
+        "name": "법인세법 제52조",
+        "url": "https://www.law.go.kr/법령/법인세법/제52조"
+      },
+      {
+        "name": "법인세법 제28조",
+        "url": "https://www.law.go.kr/법령/법인세법/제28조"
+      },
+      {
+        "name": "법인세법 시행령 제89조",
+        "url": "https://www.law.go.kr/법령/법인세법시행령/제89조"
+      },
+      {
+        "name": "법인세법 시행령 제11조",
+        "url": "https://www.law.go.kr/법령/법인세법시행령/제11조"
+      },
+      {
+        "name": "법인세법 시행규칙 제43조",
+        "url": "https://www.law.go.kr/법령/법인세법시행규칙/제43조"
+      },
+      {
+        "name": "국세청 법인세 신고안내",
+        "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2328&cntntsId=7711"
+      }
+    ],
+    "caution": "이자를 실제로 받으면 인정이자 과세가 줄고, 4.6% 선택 시 3년 유지해야 합니다.",
+    "facts": [
+      "법인이 특수관계인에게 금전을 무상 또는 낮은 이율로 대여하면 부당행위계산 부인 대상이 될 수 있음: 법인세법 제52조, 법인세법 시행령 제88조",
+      "특수관계인 금전대여의 시가는 원칙적으로 가중평균차입이자율을 적용함: 법인세법 시행령 제89조 제3항",
+      "법인은 당좌대출이자율을 시가로 선택할 수 있고, 선택하면 해당 사업연도와 이후 2개 사업연도에 적용함: 법인세법 시행령 제89조 제3항 제2호",
+      "당좌대출이자율은 연 4.6%로 규정되어 있음: 법인세법 시행규칙 제43조",
+      "대표에게 1억원을 무이자로 1년 대여하고 4.6%를 적용하면 인정이자 상당액은 460만원임: 100,000,000원×4.6%",
+      "업무와 관련 없는 가지급금 등이 있으면 그와 관련된 차입금 지급이자는 손금불산입될 수 있음: 법인세법 제28조, 법인세법 시행령 제53조",
+      "이자를 받지 않으면 인정이자는 해당 사업연도 익금에 산입되고 귀속자에 따라 상여 등으로 소득처분될 수 있음: 법인세법 제67조, 법인세법 시행령 제106조",
+      "특수관계가 소멸할 때까지 회수하지 않은 가지급금과 사업연도 종료일부터 1년 안에 회수하지 않은 미수이자는 익금에 해당할 수 있음: 법인세법 시행령 제11조 제9호의2"
+    ],
+    "review_rounds": 2
+  }
+}
