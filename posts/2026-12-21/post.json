@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-21",
+  "prefix": "HODU_261221",
+  "topic": "12월 부동산 양도세 신고",
+  "images": [
+    "HODU_261221_01.jpg",
+    "HODU_261221_02.jpg",
+    "HODU_261221_03.jpg",
+    "HODU_261221_04.jpg",
+    "HODU_261221_05.jpg",
+    "HODU_261221_06.jpg"
+  ],
+  "instagram_caption": "12월에 집 팔았나요? 🏠\n\n양도세 예정신고 기한부터 확인하세요.\n\n✔️ 26년 12월 양도 27.3.2\n✔️ 지방소득세는 2개월 뒤\n✔️ 일반 무신고 가산세 20%\n\n우리 집 신고기한이 헷갈리면 편하게 문의하세요.\n\n※ 부담부증여는 3개월, 허가 전 잔금은 허가일 기준 등 기한 예외가 있습니다.\n\n📞 상담 문의: 02-6011-3633\n💬 카카오톡: 호두 세무회계\n📍 강남역 6번 출구\n🔗 홈페이지·블로그는 프로필 링크에서\n\n#양도소득세 #부동산양도 #양도세신고 #예정신고 #1세대1주택 #필요경비 #부동산세금 #호두세무회계",
+  "threads_text": "12월에 집 팔았나요? 🏠\n\n✔️ 26년 12월 양도 27.3.2\n✔️ 지방소득세는 2개월 뒤\n✔️ 일반 무신고 가산세 20%\n\n우리 집 신고기한이 헷갈리면 편하게 문의하세요.\n\n※ 부담부증여는 3개월, 허가 전 잔금은 허가일 기준 등 기한 예외가 있습니다.\n\n📞 상담 문의: 02-6011-3633\n💬 카카오톡: 호두 세무회계\n📍 강남역 6번 출구\n🔗 https://hodutax.co.kr/\n📝 https://blog.naver.com/hotax33",
+  "fallback_cards": [],
+  "script": {
+    "topic": "12월 부동산 양도세 신고",
+    "title": "12월에 집 팔았다면 양도세 신고일은?",
+    "panels": [
+      {
+        "design": "cover card with a large blue question mark, calendar icon, and headline in a rounded speech bubble",
+        "scene": "The tax accountant holds a December calendar while the walnut mascot looks surprised beside a small house sale contract.",
+        "title": "12월 매도?",
+        "accent": "blue",
+        "lines": [
+          "잔금·등기 중",
+          "빠른 날 확인",
+          "**신고시계 시작!**"
+        ]
+      },
+      {
+        "design": "two-step timeline with green dots labeled payment and registration",
+        "scene": "The accountant points to a timeline showing a money bag first and a registry document second, while Hodu studies it with a magnifying glass.",
+        "title": "양도일은 언제",
+        "accent": "blue",
+        "lines": [
+          "원칙: 잔금일",
+          "등기 먼저면",
+          "**등기접수일**"
+        ]
+      },
+      {
+        "design": "calendar grid layout with a big yellow deadline sticker",
+        "scene": "The accountant flips from December 2026 to February 2027, and Hodu stamps a bright deadline sticker on March 2.",
+        "title": "12월 신고일",
+        "accent": "blue",
+        "lines": [
+          "달 말일부터",
+          "2개월 안에 신고",
+          "**2027.3.2까지**"
+        ]
+      },
+      {
+        "design": "stacked checklist cards with one red alert badge for final return",
+        "scene": "Hodu carries two tiny house icons, and the accountant checks separate return forms on a clipboard.",
+        "title": "두 번 팔았다면",
+        "accent": "red",
+        "lines": [
+          "예정신고 각각",
+          "다음 해 5월",
+          "**확정신고 체크**"
+        ]
+      },
+      {
+        "design": "red warning box with large percentage numbers and small calculator icons",
+        "scene": "The accountant looks serious next to a calculator showing penalties, while Hodu nervously holds an overdue tax bill.",
+        "title": "놓치면 가산세",
+        "accent": "red",
+        "lines": [
+          "일반무신고 20%",
+          "고지전: 일0.022%",
+          "**고지후 3% 추가**"
+        ]
+      },
+      {
+        "design": "final checklist with green check icons and a yellow highlighted action line",
+        "scene": "The accountant and Hodu smile together beside a neat folder labeled sale date, exemption, and expenses.",
+        "title": "마감 전 체크",
+        "accent": "green",
+        "lines": [
+          "양도일 확인",
+          "지방세도 따로",
+          "**헷갈리면 상담**"
+        ]
+      }
+    ],
+    "post": {
+      "hook": "12월에 집 팔았나요? 🏠",
+      "summary": "양도세 예정신고 기한부터 확인하세요.",
+      "points": [
+        "26년 12월 양도 27.3.2",
+        "지방소득세는 2개월 뒤",
+        "일반 무신고 가산세 20%"
+      ],
+      "closing": "우리 집 신고기한이 헷갈리면 편하게 문의하세요."
+    },
+    "hashtags": [
+      "#양도소득세",
+      "#부동산양도",
+      "#양도세신고",
+      "#예정신고",
+      "#1세대1주택",
+      "#필요경비",
+      "#부동산세금",
+      "#호두세무회계"
+    ],
+    "sources": [
+      {
+        "name": "소득세법 제98조",
+        "url": "https://www.law.go.kr/법령/소득세법/제98조"
+      },
+      {
+        "name": "소득세법 제105조",
+        "url": "https://www.law.go.kr/법령/소득세법/제105조"
+      },
+      {
+        "name": "소득세법 제110조",
+        "url": "https://www.law.go.kr/법령/소득세법/제110조"
+      },
+      {
+        "name": "소득세법 시행령 제162조",
+        "url": "https://www.law.go.kr/법령/소득세법시행령/제162조"
+      },
+      {
+        "name": "국세기본법 제5조",
+        "url": "https://www.law.go.kr/법령/국세기본법/제5조"
+      },
+      {
+        "name": "국세기본법 제47조의2",
+        "url": "https://www.law.go.kr/법령/국세기본법/제47조의2"
+      },
+      {
+        "name": "국세기본법 제47조의4",
+        "url": "https://www.law.go.kr/법령/국세기본법/제47조의4"
+      },
+      {
+        "name": "국세기본법 제48조",
+        "url": "https://www.law.go.kr/법령/국세기본법/제48조"
+      },
+      {
+        "name": "국세기본법 시행령 제27조의4",
+        "url": "https://www.law.go.kr/법령/국세기본법시행령/제27조의4"
+      },
+      {
+        "name": "지방세법 제103조의3",
+        "url": "https://www.law.go.kr/법령/지방세법/제103조의3"
+      },
+      {
+        "name": "지방세법 제103조의5",
+        "url": "https://www.law.go.kr/법령/지방세법/제103조의5"
+      }
+    ],
+    "caution": "부담부증여는 3개월, 허가 전 잔금은 허가일 기준 등 기한 예외가 있습니다.",
+    "facts": [
+      "부동산 양도소득세 예정신고는 양도일이 속하는 달의 말일부터 2개월 이내에 해야 한다: 소득세법 제105조.",
+      "부담부증여로 양도로 보는 부분은 양도일이 속하는 달의 말일부터 3개월 이내 예정신고 대상이다: 소득세법 제105조 제1항.",
+      "토지거래허가구역 토지를 허가 전에 대금 청산한 경우 예정신고기한은 허가일이 속하는 달의 말일부터 2개월이며, 허가 전에 지정 해제되면 해제일이 기준이다: 소득세법 제105조 제1항 제1호 단서.",
+      "양도일은 원칙적으로 해당 자산의 대금을 청산한 날을 기준으로 한다: 소득세법 제98조 및 소득세법 시행령 제162조.",
+      "대금 청산 전에 소유권이전등기를 한 경우 등기접수일을 양도시기로 본다: 소득세법 시행령 제162조.",
+      "2026년 12월에 양도한 부동산의 예정신고 기한은 원칙상 2027년 2월 말이다: 소득세법 제105조.",
+      "2027년 2월 28일이 일요일이고 3월 1일이 공휴일이므로 신고·납부기한은 2027년 3월 2일로 넘어간다: 국세기본법 제5조.",
+      "같은 과세기간에 부동산 등을 2회 이상 양도해 누진세율 적용 등으로 세액이 달라지는 경우 다음 해 5월 확정신고 대상이 될 수 있다: 소득세법 제110조.",
+      "일반 무신고 가산세는 산출세액 등의 20%, 부정행위 무신고는 40%가 적용된다: 국세기본법 제47조의2.",
+      "예정신고 무신고 후 확정신고기한까지 신고하면 무신고가산세의 50%가 감면될 수 있다: 국세기본법 제48조 제2항.",
+      "납부지연가산세의 1일 10만분의 22 이자율은 법정납부기한 다음 날부터 고지서상 납부기한까지의 고지 전 기준이다: 국세기본법 제47조의4 및 국세기본법 시행령 제27조의4 제1항.",
+      "고지서상 납부기한 후에도 미납하면 3%가 추가되고, 이후 1개월마다 1만분의 67의 이율이 적용된다: 국세기본법 제47조의4 및 국세기본법 시행령 제27조의4 제2항.",
+      "양도소득분 개인지방소득세의 세율은 소득세법상 양도소득세율의 10분의 1 수준이다: 지방세법 제103조의3.",
+      "양도소득분 개인지방소득세 예정신고·납부기한은 소득세법 제105조에 따른 양도소득세 예정신고기한에 2개월을 더한 날이다: 지방세법 제103조의5 제1항."
+    ],
+    "review_rounds": 3
+  }
+}
