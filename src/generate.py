@@ -164,8 +164,30 @@ def _clean(text: str) -> str:
     return " ".join(str(text or "").replace("**", "").split())
 
 
-def captions(script: dict) -> tuple[str, str]:
-    """짧은 블록을 빈 줄로 나눠 읽기 쉬운 게시글로 조립한다."""
+def contact_block(style_md: str) -> tuple[str, str]:
+    """style.md '## 상담 안내' 아래 '- ' 줄들을 (인스타용, 쓰레드용)으로 모은다.
+    줄 앞에 [인스타] 또는 [쓰레드]를 붙이면 그 곳에만 들어간다."""
+    section = re.search(r"##\s*상담 안내[^\n]*\n(.*?)(?=\n##\s|\Z)", style_md, re.DOTALL)
+    if not section:
+        return "", ""
+    ig, th = [], []
+    for line in re.findall(r"^-\s*(.+)$", section.group(1), re.MULTILINE):
+        line = line.strip()
+        if not line or "(여기에" in line:
+            continue
+        if line.startswith("[인스타]"):
+            ig.append(line[len("[인스타]"):].strip())
+        elif line.startswith("[쓰레드]"):
+            th.append(line[len("[쓰레드]"):].strip())
+        else:
+            ig.append(line)
+            th.append(line)
+    return "\n".join(ig), "\n".join(th)
+
+
+def captions(script: dict, contact: tuple[str, str] = ("", "")) -> tuple[str, str]:
+    """짧은 블록을 빈 줄로 나눠 읽기 쉬운 게시글로 조립한다. contact는 프로그램이 그대로 붙이는 (인스타, 쓰레드) 연락처."""
+    contact_ig, contact_th = contact
     post = script.get("post") or {}
     hook = _clean(post.get("hook"))
     summary = _clean(post.get("summary"))
@@ -183,8 +205,10 @@ def captions(script: dict) -> tuple[str, str]:
         body_ig = [hook, summary, point_block, closing]
         body_th = [hook, point_block, closing]
 
-    instagram = "\n\n".join(x for x in (*body_ig, caution, hashtags) if x)[:2200]
-    threads = "\n\n".join(x for x in (*body_th, caution) if x)
+    instagram = "\n\n".join(x for x in (*body_ig, caution, contact_ig, hashtags) if x)[:2200]
+    threads = "\n\n".join(x for x in (*body_th, caution, contact_th) if x)
+    if len(threads) > 500:  # 쓰레드는 500자 제한: 주의 문구부터 빼고, 연락처는 지킨다
+        threads = "\n\n".join(x for x in (*body_th, contact_th) if x)
     if len(threads) > 500:
         threads = "\n\n".join(x for x in body_th if x)[:500]
     return instagram, threads
@@ -252,7 +276,7 @@ def main() -> None:
     combine([Image.open(p) for p in pngs]).save(combined, "PNG")
     verify_all(pngs, combined, band)
 
-    instagram, threads = captions(script)
+    instagram, threads = captions(script, contact_block(style_md))
     md_path = out_dir / f"{prefix}_POSTS.md"
     md_path.write_text(posts_markdown(script, prefix, instagram, threads, used_fallback), encoding="utf-8")
     build_zip(out_dir / f"{prefix}_ALL.zip", pngs + [combined, md_path])
