@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-22",
+  "prefix": "HODU_261222",
+  "topic": "일반과세자 2기 부가세",
+  "images": [
+    "HODU_261222_01.jpg",
+    "HODU_261222_02.jpg",
+    "HODU_261222_03.jpg",
+    "HODU_261222_04.jpg",
+    "HODU_261222_05.jpg",
+    "HODU_261222_06.jpg"
+  ],
+  "instagram_caption": "1월 부가세, 지금 준비📌\n\n개인 일반과세자는 2기 확정신고를 준비할 때입니다.\n\n✔️ 기간: 기본 7~12월\n✔️ 월합계: 1.11(월)\n✔️ 신고납부: 1.25\n\n자료가 헷갈리면 사업장별로 확인해 드려요.\n\n※ 예정신고했다면 확정신고는 10~12월분 등 개인 상황에 따라 달라집니다.\n\n📞 상담 문의: 02-6011-3633\n💬 카카오톡: 호두 세무회계\n📍 강남역 6번 출구\n🔗 홈페이지·블로그는 프로필 링크에서\n\n#부가가치세 #일반과세자 #개인사업자 #부가세신고 #사업자신고 #세무사 #호두세무회계",
+  "threads_text": "1월 부가세, 지금 준비📌\n\n✔️ 기간: 기본 7~12월\n✔️ 월합계: 1.11(월)\n✔️ 신고납부: 1.25\n\n자료가 헷갈리면 사업장별로 확인해 드려요.\n\n※ 예정신고했다면 확정신고는 10~12월분 등 개인 상황에 따라 달라집니다.\n\n📞 상담 문의: 02-6011-3633\n💬 카카오톡: 호두 세무회계\n📍 강남역 6번 출구\n🔗 https://hodutax.co.kr/\n📝 https://blog.naver.com/hotax33",
+  "fallback_cards": [],
+  "script": {
+    "topic": "일반과세자 2기 부가세",
+    "title": "개인 일반과세자 1월 부가세 준비",
+    "panels": [
+      {
+        "design": "cover card with a large blue question mark bubble and small January calendar stickers",
+        "scene": "The accountant points at a January calendar while the walnut mascot looks surprised, holding receipts and a card terminal on a warm cream background.",
+        "title": "1월 부가세?",
+        "accent": "blue",
+        "lines": [
+          "개인 일반과세자",
+          "2기 확정신고",
+          "**지금 준비!**"
+        ]
+      },
+      {
+        "design": "two-column timeline with green period tags and a bold yellow deadline badge",
+        "scene": "The accountant draws a July-to-December timeline on a whiteboard, and the walnut mascot marks October with a small blue sticker.",
+        "title": "기간·기한",
+        "accent": "green",
+        "lines": [
+          "기본 7~12월",
+          "예정신고자 10~12월",
+          "**2027.1.25까지**"
+        ]
+      },
+      {
+        "design": "receipt checklist with green check icons and a small blue sales-data cloud",
+        "scene": "The walnut mascot gathers tax invoices, card slips, and mobile app sales icons into a box while the accountant checks them with a clipboard.",
+        "title": "매출 모으기",
+        "accent": "green",
+        "lines": [
+          "세금계산서",
+          "카드·현금영수증",
+          "**PG·배달앱도**"
+        ]
+      },
+      {
+        "design": "red warning card with three document icons and a yellow caution strip",
+        "scene": "The accountant gently stops the walnut mascot from putting a tax-free invoice into a VAT deduction folder.",
+        "title": "매입 체크",
+        "accent": "red",
+        "lines": [
+          "부가세 표시 증빙",
+          "세금계산서·카드",
+          "**계산서 공제X**"
+        ]
+      },
+      {
+        "design": "calculator layout with blue number blocks and a bold yellow result pill",
+        "scene": "The accountant uses a large calculator, and the walnut mascot holds number cards labeled tax amount 300, 120, and 80.",
+        "title": "세액 계산",
+        "accent": "blue",
+        "lines": [
+          "매출세액300",
+          "−매입세액120−80",
+          "**납부 100만원**"
+        ]
+      },
+      {
+        "design": "final checklist card with three tick boxes and a green ribbon headline",
+        "scene": "The accountant and walnut mascot high-five beside a neatly stacked filing folder and a January desk calendar showing the 11th and 25th circled.",
+        "title": "마감 체크",
+        "accent": "green",
+        "lines": [
+          "월합계 1.11(월)",
+          "1.25 신고·납부",
+          "**누락 전 점검**"
+        ]
+      }
+    ],
+    "post": {
+      "hook": "1월 부가세, 지금 준비📌",
+      "summary": "개인 일반과세자는 2기 확정신고를 준비할 때입니다.",
+      "points": [
+        "기간: 기본 7~12월",
+        "월합계: 1.11(월)",
+        "신고납부: 1.25"
+      ],
+      "closing": "자료가 헷갈리면 사업장별로 확인해 드려요."
+    },
+    "hashtags": [
+      "#부가가치세",
+      "#일반과세자",
+      "#개인사업자",
+      "#부가세신고",
+      "#사업자신고",
+      "#세무사",
+      "#호두세무회계"
+    ],
+    "sources": [
+      {
+        "name": "국세청 신고납부기한",
+        "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2273&cntntsId=7694"
+      },
+      {
+        "name": "국세청 부가가치세 개요",
+        "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2272&cntntsId=7693"
+      },
+      {
+        "name": "국가법령정보센터 부가가치세법",
+        "url": "https://www.law.go.kr/법령/부가가치세법"
+      },
+      {
+        "name": "국가법령정보센터 국세기본법",
+        "url": "https://www.law.go.kr/법령/국세기본법"
+      }
+    ],
+    "caution": "예정신고했다면 확정신고는 10~12월분 등 개인 상황에 따라 달라집니다.",
+    "facts": [
+      "부가가치세 과세기간은 제1기 1.1~6.30, 제2기 7.1~12.31입니다(부가가치세법 제5조).",
+      "사업자는 각 과세기간 종료 후 25일 이내 확정신고·납부합니다(부가가치세법 제49조, 국세청 신고납부기한).",
+      "2026년 제2기 확정신고의 일반적인 신고·납부기한은 2027.1.25입니다(부가가치세법 제49조).",
+      "개인 일반과세자가 2026년 제2기 예정신고를 한 경우 확정신고 대상은 10~12월분으로 보아야 합니다(부가가치세법 제48조·제49조, 국세청 신고납부기한).",
+      "월합계 세금계산서 등 발급특례는 공급일이 속하는 달의 다음 달 10일까지 발급할 수 있습니다(부가가치세법 제34조 제3항).",
+      "2027.1.10은 일요일이므로 12월분 월합계 세금계산서 발급기한은 2027.1.11까지입니다(국세기본법 제5조, 국세청 안내).",
+      "신용카드매출전표·현금영수증 발행분과 PG·배달앱 매출도 부가가치세 신고 매출 자료에 포함해 확인해야 합니다(부가가치세법 제29조, 국세청 부가가치세 개요).",
+      "사업 관련 매입세액은 공제 가능하나 세금계산서, 일정한 신용카드매출전표 등 부가세 확인 증빙을 갖춰야 합니다(부가가치세법 제38조·제46조).",
+      "면세사업자가 발급한 계산서는 부가가치세 매입세액공제 증빙이 아니므로 공제할 수 없습니다(부가가치세법 제38조·제39조).",
+      "기업업무추진비, 비영업용 소형승용차 관련 매입세액 등은 공제하지 않습니다(부가가치세법 제39조 제1항 제5호·제6호).",
+      "납부세액은 매출세액에서 매입세액을 차감해 계산하며, 확정신고 시 예정고지세액 등을 차감합니다(부가가치세법 제37조·제49조, 부가가치세 신고서 서식)."
+    ],
+    "review_rounds": 3
+  }
+}
