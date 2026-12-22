@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-23",
+  "prefix": "HODU_261223",
+  "topic": "재산세 6월 1일 기준",
+  "images": [
+    "HODU_261223_01.jpg",
+    "HODU_261223_02.jpg",
+    "HODU_261223_03.jpg",
+    "HODU_261223_04.jpg",
+    "HODU_261223_05.jpg",
+    "HODU_261223_06.jpg"
+  ],
+  "instagram_caption": "재산세, 누가 낼까요? 🏠\n\n재산세는 6월 1일 사실상 소유자 기준입니다.\n\n✔️ 과세기준일 6월 1일\n✔️ 주택은 7월·9월 납부\n✔️ 20만원 이하는 7월 고지\n\n6월 전후 매매라면 우리 집 기준을 확인해보세요.\n\n※ 6/1 당일 잔금은 매수자 부담이며, 잔금 전 등기 시 등기일 기준입니다.\n\n📞 상담 문의: 02-6011-3633\n💬 카카오톡: 호두 세무회계\n📍 강남역 6번 출구\n🔗 홈페이지·블로그는 프로필 링크에서\n\n#재산세 #부동산세금 #주택매매 #취득세 #보유세 #6월1일 #호두세무회계",
+  "threads_text": "재산세, 누가 낼까요? 🏠\n\n✔️ 과세기준일 6월 1일\n✔️ 주택은 7월·9월 납부\n✔️ 20만원 이하는 7월 고지\n\n6월 전후 매매라면 우리 집 기준을 확인해보세요.\n\n※ 6/1 당일 잔금은 매수자 부담이며, 잔금 전 등기 시 등기일 기준입니다.\n\n📞 상담 문의: 02-6011-3633\n💬 카카오톡: 호두 세무회계\n📍 강남역 6번 출구\n🔗 https://hodutax.co.kr/\n📝 https://blog.naver.com/hotax33",
+  "fallback_cards": [],
+  "script": {
+    "topic": "재산세 6월 1일 기준",
+    "title": "재산세는 6월 1일 사실상 소유자가 냅니다",
+    "panels": [
+      {
+        "design": "question cover card with a big blue calendar icon marked June 1 and two speech bubbles",
+        "scene": "The accountant holds a house contract while Hodu points at a calendar, looking curious and slightly worried.",
+        "title": "누가 내나요?",
+        "accent": "blue",
+        "lines": [
+          "집을 사고팔 때",
+          "재산세가 헷갈려요",
+          "**답은 6월 1일!**"
+        ]
+      },
+      {
+        "design": "large green date badge in the center with a simple rule box underneath",
+        "scene": "The accountant smiles and circles June 1 on a desk calendar. Hodu nods with a tiny pen.",
+        "title": "기준일 6/1",
+        "accent": "green",
+        "lines": [
+          "매년 6월 1일",
+          "사실상 소유자",
+          "**재산세 납세자**"
+        ]
+      },
+      {
+        "design": "two-step timeline with blue arrows: July and September payment windows",
+        "scene": "Hodu carries two tax bills labeled July and September while the accountant checks them on a tablet.",
+        "title": "주택 납부월",
+        "accent": "blue",
+        "lines": [
+          "7/16~7/31 절반",
+          "9/16~9/30 절반",
+          "**20만원↓ 7월 한 번**"
+        ]
+      },
+      {
+        "design": "three-row comparison card with colored date chips: green May 31, blue June 1, red June 2",
+        "scene": "The accountant compares three house sale schedules on a board. Hodu looks relieved while holding a stamp marked buyer.",
+        "title": "6/1 잔금은?",
+        "accent": "blue",
+        "lines": [
+          "5/31 잔금: 매수자",
+          "6/1 잔금: 매수자",
+          "6/2 잔금: 매도자",
+          "**6/1 기준 판단**"
+        ]
+      },
+      {
+        "design": "three property icons in separate rounded boxes: house, building, land",
+        "scene": "The accountant places icons of an apartment, a shop building, and land on a board. Hodu holds sticky notes.",
+        "title": "주택 말고도",
+        "accent": "green",
+        "lines": [
+          "건축물: 7월",
+          "토지: 9월",
+          "주택은 7·9월"
+        ]
+      },
+      {
+        "design": "final checklist with green check icons and a yellow highlighted bottom strip",
+        "scene": "The accountant gives a checklist to Hodu, who stamps a big green check mark beside a calendar.",
+        "title": "계약 전 체크",
+        "accent": "green",
+        "lines": [
+          "잔금일 확인",
+          "등기일도 확인",
+          "고지서 주소 확인",
+          "**6/1 전후는 꼭 상담**"
+        ]
+      }
+    ],
+    "post": {
+      "hook": "재산세, 누가 낼까요? 🏠",
+      "summary": "재산세는 6월 1일 사실상 소유자 기준입니다.",
+      "points": [
+        "과세기준일 6월 1일",
+        "주택은 7월·9월 납부",
+        "20만원 이하는 7월 고지"
+      ],
+      "closing": "6월 전후 매매라면 우리 집 기준을 확인해보세요."
+    },
+    "hashtags": [
+      "#재산세",
+      "#부동산세금",
+      "#주택매매",
+      "#취득세",
+      "#보유세",
+      "#6월1일",
+      "#호두세무회계"
+    ],
+    "sources": [
+      {
+        "name": "국가법령정보센터 지방세법 제107조",
+        "url": "https://www.law.go.kr/법령/지방세법/제107조"
+      },
+      {
+        "name": "국가법령정보센터 지방세법 제114조",
+        "url": "https://www.law.go.kr/법령/지방세법/제114조"
+      },
+      {
+        "name": "국가법령정보센터 지방세법 제115조",
+        "url": "https://www.law.go.kr/법령/지방세법/제115조"
+      },
+      {
+        "name": "위택스 지방세 안내",
+        "url": "https://www.wetax.go.kr/"
+      }
+    ],
+    "caution": "6/1 당일 잔금은 매수자 부담이며, 잔금 전 등기 시 등기일 기준입니다.",
+    "facts": [
+      "재산세 과세기준일은 매년 6월 1일입니다: 지방세법 제114조.",
+      "재산세 납세의무자는 과세기준일 현재 재산을 사실상 소유한 자입니다: 지방세법 제107조 제1항.",
+      "6월 1일 당일 잔금으로 취득한 경우 매수자가 과세기준일 현재 사실상 소유자로 보아 재산세 납세의무자가 됩니다: 지방세법 제107조 제1항·제114조.",
+      "주택분 재산세 납기는 7월 16일~31일, 9월 16일~30일입니다: 지방세법 제115조 제1항 제3호.",
+      "주택분 재산세는 2분의 1씩 나누어 부과·징수합니다: 지방세법 제115조 제1항 제3호.",
+      "해당 연도 주택분 재산세액이 20만원 이하이면 조례로 정하는 바에 따라 7월에 한꺼번에 부과·징수할 수 있습니다: 지방세법 제115조 제1항 제3호 단서.",
+      "건축물분 재산세 납기는 7월 16일~31일입니다: 지방세법 제115조 제1항 제2호.",
+      "토지분 재산세 납기는 9월 16일~30일입니다: 지방세법 제115조 제1항 제1호.",
+      "매매 사례의 납세자 판단은 6월 1일 현재 사실상 소유자를 기준으로 한 설명입니다: 지방세법 제107조·제114조."
+    ],
+    "review_rounds": 2
+  }
+}
