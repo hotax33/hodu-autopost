@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-24",
+  "prefix": "HODU_261224",
+  "topic": "원천세 반기납부 신청",
+  "images": [
+    "HODU_261224_01.jpg",
+    "HODU_261224_02.jpg",
+    "HODU_261224_03.jpg",
+    "HODU_261224_04.jpg",
+    "HODU_261224_05.jpg",
+    "HODU_261224_06.jpg"
+  ],
+  "instagram_caption": "원천세, 모아 낼 수 있어요 💡\n\n직전연도 상시고용 평균 20명 이하가 대상입니다.\n\n✔️ 직전연도 평균 20명 이하\n✔️ 12월31일까지 신청\n✔️ 7월10일 휴일→다음 영업일\n\n우리 사업장 적용 여부가 헷갈리면 편하게 문의하세요.\n\n※ 금융·보험업 등은 제외, 소득처분 상여 등 원천세는 반기납부 대상이 아닙니다.\n\n📞 상담 문의: 02-6011-3633\n💬 카카오톡: 호두 세무회계\n📍 강남역 6번 출구\n🔗 홈페이지·블로그는 프로필 링크에서\n\n#세금 #원천세 #반기납부 #급여신고 #인건비 #개인사업자 #법인세무 #호두세무회계",
+  "threads_text": "원천세, 모아 낼 수 있어요 💡\n\n✔️ 직전연도 평균 20명 이하\n✔️ 12월31일까지 신청\n✔️ 7월10일 휴일→다음 영업일\n\n우리 사업장 적용 여부가 헷갈리면 편하게 문의하세요.\n\n※ 금융·보험업 등은 제외, 소득처분 상여 등 원천세는 반기납부 대상이 아닙니다.\n\n📞 상담 문의: 02-6011-3633\n💬 카카오톡: 호두 세무회계\n📍 강남역 6번 출구\n🔗 https://hodutax.co.kr/\n📝 https://blog.naver.com/hotax33",
+  "fallback_cards": [],
+  "script": {
+    "topic": "원천세 반기납부 신청",
+    "title": "12월 말까지 원천세 반기납부 신청하세요",
+    "panels": [
+      {
+        "design": "headline inside a big blue question bubble with small calendar icons around it",
+        "scene": "The accountant points to a December calendar marked 31, while Hodu mascot looks surprised holding a payroll envelope.",
+        "title": "매달 원천세?",
+        "accent": "blue",
+        "lines": [
+          "직원 급여 원천세",
+          "매달 10일 납부",
+          "**줄일 방법 있을까?**"
+        ]
+      },
+      {
+        "design": "simple eligibility card with three green check icons and rounded white boxes",
+        "scene": "The accountant holds a checklist, and Hodu stamps green check marks next to small employee icons.",
+        "title": "대상 사업장",
+        "accent": "green",
+        "lines": [
+          "상시고용 평균",
+          "직전연도 20명↓",
+          "**승인받아야 가능**"
+        ]
+      },
+      {
+        "design": "deadline-focused layout with a red date badge and an application form illustration",
+        "scene": "Hodu rushes with an application form toward the accountant, who calmly points at a red deadline sign.",
+        "title": "12월 신청",
+        "accent": "red",
+        "lines": [
+          "12월 1~31일",
+          "세무서·홈택스 신청",
+          "**내년 상반기부터**"
+        ]
+      },
+      {
+        "design": "two-column comparison: monthly payment on left and semiannual payment on right with blue arrows",
+        "scene": "The accountant compares six small tax bills with one larger tax bill, while Hodu counts coins.",
+        "title": "납부 예시",
+        "accent": "blue",
+        "lines": [
+          "월 원천세 10만원",
+          "상반기 60만원",
+          "**2027년 7월12일**"
+        ]
+      },
+      {
+        "design": "red warning box with an X icon and small industry building icons",
+        "scene": "Hodu raises a warning flag beside a bank building icon, and the accountant points to a caution label.",
+        "title": "주의할 점",
+        "accent": "red",
+        "lines": [
+          "금융·보험 제외",
+          "요건 계속 충족",
+          "**포기 땐 신청서**"
+        ]
+      },
+      {
+        "design": "final checklist with three large checkbox rows and a yellow highlight bar at the bottom",
+        "scene": "The accountant and Hodu smile together while checking off a year-end payroll checklist on a clipboard.",
+        "title": "연말 체크",
+        "accent": "green",
+        "lines": [
+          "직원 수 확인",
+          "12월 말 신청",
+          "**납부일 메모**"
+        ]
+      }
+    ],
+    "post": {
+      "hook": "원천세, 모아 낼 수 있어요 💡",
+      "summary": "직전연도 상시고용 평균 20명 이하가 대상입니다.",
+      "points": [
+        "직전연도 평균 20명 이하",
+        "12월31일까지 신청",
+        "7월10일 휴일→다음 영업일"
+      ],
+      "closing": "우리 사업장 적용 여부가 헷갈리면 편하게 문의하세요."
+    },
+    "hashtags": [
+      "#세금",
+      "#원천세",
+      "#반기납부",
+      "#급여신고",
+      "#인건비",
+      "#개인사업자",
+      "#법인세무",
+      "#호두세무회계"
+    ],
+    "sources": [
+      {
+        "name": "소득세법 제128조",
+        "url": "https://www.law.go.kr/법령/소득세법/제128조"
+      },
+      {
+        "name": "소득세법 시행령 제186조",
+        "url": "https://www.law.go.kr/법령/소득세법시행령/제186조"
+      },
+      {
+        "name": "국세기본법 제5조",
+        "url": "https://www.law.go.kr/법령/국세기본법/제5조"
+      },
+      {
+        "name": "소득세법 시행규칙",
+        "url": "https://www.law.go.kr/법령/소득세법시행규칙"
+      }
+    ],
+    "caution": "금융·보험업 등은 제외, 소득처분 상여 등 원천세는 반기납부 대상이 아닙니다.",
+    "facts": [
+      "원천징수의무자는 원칙적으로 원천징수한 세액을 징수일이 속하는 달의 다음 달 10일까지 납부한다: 소득세법 제128조",
+      "반기별 납부 대상은 직전 연도 매월 말일 현재 상시고용인원 평균이 20명 이하인 원천징수의무자다: 소득세법 제128조 및 소득세법 시행령 제186조",
+      "금융 및 보험업을 영위하는 원천징수의무자는 반기별 납부 대상에서 제외된다: 소득세법 시행령 제186조",
+      "반기별 납부는 관할 세무서장의 승인 또는 지정이 필요하다: 소득세법 제128조 및 소득세법 시행령 제186조",
+      "반기별 납부 승인신청은 6월 또는 12월에 할 수 있어 12월 31일까지 신청하는 연말 점검 주제에 해당한다: 소득세법 시행령 제186조",
+      "반기별 납부 승인을 받은 경우 1~6월 징수분은 7월 10일까지, 7~12월 징수분은 다음 해 1월 10일까지 납부한다: 소득세법 제128조",
+      "2027년 7월 10일은 토요일이므로 국세 납부기한은 다음 날이 공휴일인 경우 그 다음 날인 2027년 7월 12일로 연장된다: 국세기본법 제5조",
+      "월 원천세가 10만원이면 1~6월 합계는 60만원이고, 2027년 상반기분 납부기한 예시는 2027년 7월 12일이다: 소득세법 제128조 및 국세기본법 제5조",
+      "법인세법에 따라 처분된 상여·배당·기타소득 등에 대한 원천징수세액은 반기별 납부 대상에서 제외된다: 소득세법 제128조 제2항 각 호",
+      "반기별 납부 승인은 요건을 계속 갖추는 동안 적용되며, 매월 납부로 돌아가려면 포기 신청서를 제출한다: 소득세법 시행령 제186조 및 소득세법 시행규칙 관련 서식"
+    ],
+    "review_rounds": 2
+  }
+}
