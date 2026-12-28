@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-29",
+  "prefix": "HODU_261229",
+  "topic": "전자세금계산서 기한",
+  "images": [
+    "HODU_261229_01.jpg",
+    "HODU_261229_02.jpg",
+    "HODU_261229_03.jpg",
+    "HODU_261229_04.jpg",
+    "HODU_261229_05.jpg",
+    "HODU_261229_06.jpg"
+  ],
+  "instagram_caption": "1월 11일 전 확인! ⚠️\n\n12월 세금계산서는 기한이 가산세를 가릅니다.\n\n✔️ 월합계 작성일자 12/31\n✔️ 발급은 2027.1.11까지\n✔️ 1/25 넘으면 0.5%·2%\n\n우리 사업장 발급 의무가 헷갈리면 편하게 문의하세요.\n\n※ 1/11을 넘겨도 1/25까지 발급하면 1%, 개인 의무 여부는 개별 확인하세요.\n\n📞 상담 문의: 02-6011-3633\n💬 카카오톡: 호두 세무회계\n📍 강남역 6번 출구\n🔗 홈페이지·블로그는 프로필 링크에서\n\n#세금 #전자세금계산서 #세금계산서 #가산세 #홈택스 #사업자세금 #부가가치세 #호두세무회계",
+  "threads_text": "1월 11일 전 확인! ⚠️\n\n✔️ 월합계 작성일자 12/31\n✔️ 발급은 2027.1.11까지\n✔️ 1/25 넘으면 0.5%·2%\n\n우리 사업장 발급 의무가 헷갈리면 편하게 문의하세요.\n\n※ 1/11을 넘겨도 1/25까지 발급하면 1%, 개인 의무 여부는 개별 확인하세요.\n\n📞 상담 문의: 02-6011-3633\n💬 카카오톡: 호두 세무회계\n📍 강남역 6번 출구\n🔗 https://hodutax.co.kr/\n📝 https://blog.naver.com/hotax33",
+  "fallback_cards": [],
+  "script": {
+    "topic": "전자세금계산서 기한",
+    "title": "12월 전자세금계산서 마감 체크",
+    "panels": [
+      {
+        "design": "headline inside a blue calendar-shaped speech bubble with a small red deadline sticker",
+        "scene": "The tax accountant points at a desk calendar marked January while Hodu looks surprised holding a stack of receipts.",
+        "title": "12월분, 언제?",
+        "accent": "blue",
+        "lines": [
+          "연말 거래 많죠?",
+          "세금계산서도",
+          "**기한 놓치면 가산세**"
+        ]
+      },
+      {
+        "design": "green invoice card with a yellow date stamp and a tiny footnote ribbon",
+        "scene": "The accountant writes December 31 on a digital invoice, while Hodu flips a calendar from December to January.",
+        "title": "월합계 기한",
+        "accent": "green",
+        "lines": [
+          "원칙은 공급시기",
+          "월합계 12/31 작성",
+          "**1/11까지 발급**"
+        ]
+      },
+      {
+        "design": "two-column comparison table with green label pills and yellow value pills",
+        "scene": "The accountant holds two signs labeled corporation and individual, while Hodu checks a sales total on a calculator.",
+        "title": "전자 의무",
+        "accent": "green",
+        "lines": [
+          "법인은 모두 의무",
+          "개인 8천만원↑",
+          "**의무자 종이 1%**"
+        ]
+      },
+      {
+        "design": "blue upload flow diagram with two deadline flags: next day and January 25",
+        "scene": "The accountant clicks a laptop showing an upload arrow, and Hodu watches a digital invoice fly to the tax office cloud.",
+        "title": "전송 기한",
+        "accent": "blue",
+        "lines": [
+          "발급 다음 날 전송",
+          "1/25까지 0.3%",
+          "**넘기면 0.5%**"
+        ]
+      },
+      {
+        "design": "red warning board with two penalty tags split by a bold January 25 line",
+        "scene": "Hodu nervously holds a red warning triangle, while the accountant calmly circles January 25 and penalty percentages on a whiteboard.",
+        "title": "1/11 넘기면",
+        "accent": "red",
+        "lines": [
+          "1/25까지 1%",
+          "그 뒤는 2%",
+          "**공급가액 기준**"
+        ]
+      },
+      {
+        "design": "checklist layout with green check icons and a final yellow action strip",
+        "scene": "The accountant and Hodu sit together at a tidy desk, checking off December sales invoices before the deadline.",
+        "title": "마감 체크",
+        "accent": "green",
+        "lines": [
+          "12월 매출 확인",
+          "누락 거래 발급",
+          "**1/11 전 점검**"
+        ]
+      }
+    ],
+    "post": {
+      "hook": "1월 11일 전 확인! ⚠️",
+      "summary": "12월 세금계산서는 기한이 가산세를 가릅니다.",
+      "points": [
+        "월합계 작성일자 12/31",
+        "발급은 2027.1.11까지",
+        "1/25 넘으면 0.5%·2%"
+      ],
+      "closing": "우리 사업장 발급 의무가 헷갈리면 편하게 문의하세요."
+    },
+    "hashtags": [
+      "#세금",
+      "#전자세금계산서",
+      "#세금계산서",
+      "#가산세",
+      "#홈택스",
+      "#사업자세금",
+      "#부가가치세",
+      "#호두세무회계"
+    ],
+    "sources": [
+      {
+        "name": "국가법령정보센터 부가가치세법 제34조",
+        "url": "https://www.law.go.kr/법령/부가가치세법/제34조"
+      },
+      {
+        "name": "국가법령정보센터 부가가치세법 제60조",
+        "url": "https://www.law.go.kr/법령/부가가치세법/제60조"
+      },
+      {
+        "name": "국가법령정보센터 부가가치세법 시행령 제68조",
+        "url": "https://www.law.go.kr/법령/부가가치세법시행령/제68조"
+      },
+      {
+        "name": "국세상담센터 전자세금계산서 상담자료",
+        "url": "https://call.nts.go.kr/call/taxInfo/selectTaxInfoList.do?mi=1318"
+      }
+    ],
+    "caution": "1/11을 넘겨도 1/25까지 발급하면 1%, 개인 의무 여부는 개별 확인하세요.",
+    "facts": [
+      "세금계산서는 원칙적으로 재화 또는 용역의 공급시기에 발급해야 함: 부가가치세법 제34조 제1항",
+      "월합계 세금계산서는 작성일자를 그 달의 말일로 하여 다음 달 10일까지 발급 가능: 부가가치세법 제34조 제3항",
+      "부가가치세법 제34조 제3항은 발급기한일이 공휴일 또는 토요일이면 바로 다음 영업일로 규정하므로, 2027년 1월 10일 일요일 다음 날인 2027년 1월 11일이 12월 월합계 발급기한임",
+      "법인사업자는 전자세금계산서 발급 의무 대상: 부가가치세법 제32조",
+      "개인사업자는 직전연도 사업장별 재화·용역 공급가액 합계액이 8천만원 이상이면 전자세금계산서 발급 의무 대상: 부가가치세법 시행령 제68조",
+      "전자세금계산서 발급명세는 발급일의 다음 날까지 국세청장에게 전송해야 함: 부가가치세법 제32조",
+      "전자세금계산서 발급명세를 발급일 다음 날 이후 확정신고기한까지 전송하면 공급가액의 0.3% 지연전송 가산세 대상: 부가가치세법 제60조 제2항",
+      "전자세금계산서 발급명세를 확정신고기한까지 전송하지 않으면 공급가액의 0.5% 미전송 가산세 대상: 부가가치세법 제60조 제2항",
+      "세금계산서를 발급기한 후 확정신고기한까지 발급하면 공급가액의 1% 지연발급 가산세 대상: 부가가치세법 제60조 제2항",
+      "세금계산서를 확정신고기한까지 발급하지 않으면 공급가액의 2% 미발급 가산세 대상: 부가가치세법 제60조 제2항",
+      "전자세금계산서 의무발급자가 전자세금계산서 외의 세금계산서를 발급하면 공급가액의 1% 가산세 대상: 부가가치세법 제60조 제2항"
+    ],
+    "review_rounds": 2
+  }
+}
