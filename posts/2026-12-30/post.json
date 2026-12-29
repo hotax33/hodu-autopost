@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-30",
+  "prefix": "HODU_261230",
+  "topic": "연말 잔금일 양도세",
+  "images": [
+    "HODU_261230_01.jpg",
+    "HODU_261230_02.jpg",
+    "HODU_261230_03.jpg",
+    "HODU_261230_04.jpg",
+    "HODU_261230_05.jpg",
+    "HODU_261230_06.jpg"
+  ],
+  "instagram_caption": "잔금일이 세금 가릅니다 🏠\n\n연말 매매는 양도일 판단이 세금의 출발점입니다.\n\n✔️ 잔금일이 양도일 1순위\n✔️ 12월 양도 2027.3.2\n✔️ 2027 10년거주 1주택 공제↑\n\n연말 잔금 일정이 헷갈리면 편하게 문의하세요\n\n※ 10년거주 공제확대는 27년 양도분부터, 중과완화는 26.5.10. 이후 양도분도 27년 신고 시 적용돼요.\n\n📞 상담 문의: 02-6011-3633\n💬 카카오톡: 호두 세무회계\n📍 강남역 6번 출구\n🔗 홈페이지·블로그는 프로필 링크에서\n\n#세금 #양도소득세 #부동산양도 #잔금일 #양도세신고 #1세대1주택 #호두세무회계",
+  "threads_text": "잔금일이 세금 가릅니다 🏠\n\n✔️ 잔금일이 양도일 1순위\n✔️ 12월 양도 2027.3.2\n✔️ 2027 10년거주 1주택 공제↑\n\n연말 잔금 일정이 헷갈리면 편하게 문의하세요\n\n※ 10년거주 공제확대는 27년 양도분부터, 중과완화는 26.5.10. 이후 양도분도 27년 신고 시 적용돼요.\n\n📞 상담 문의: 02-6011-3633\n💬 카카오톡: 호두 세무회계\n📍 강남역 6번 출구\n🔗 https://hodutax.co.kr/\n📝 https://blog.naver.com/hotax33",
+  "fallback_cards": [],
+  "script": {
+    "topic": "연말 잔금일 양도세",
+    "title": "연말 부동산 매매, 잔금일이 세금을 가릅니다",
+    "panels": [
+      {
+        "design": "headline inside a big blue question bubble with small December and January calendar icons",
+        "scene": "The walnut mascot holds a real estate contract and looks puzzled, while the tax accountant points at two calendars labeled December and January.",
+        "title": "올해 양도?",
+        "accent": "blue",
+        "lines": [
+          "12월 계약했는데",
+          "잔금은 1월이면?",
+          "**세금 연도는 언제?**"
+        ]
+      },
+      {
+        "design": "clean green rule card with a large key icon and one highlighted rule strip",
+        "scene": "The accountant hands over a house key, and the walnut mascot checks a final payment receipt.",
+        "title": "계약일 아님",
+        "accent": "green",
+        "lines": [
+          "양도일 기준은",
+          "대금청산일",
+          "**잔금일이 핵심**"
+        ]
+      },
+      {
+        "design": "red warning card with a stamped registry document and a bold date circle",
+        "scene": "The accountant raises a red caution sign, while the walnut mascot points at a property registration certificate.",
+        "title": "등기 먼저면",
+        "accent": "red",
+        "lines": [
+          "잔금 전 등기?",
+          "등기접수일 기준",
+          "**등기부 날짜 확인**"
+        ]
+      },
+      {
+        "design": "blue timeline card showing month-end plus two months, with a small exception badge",
+        "scene": "The accountant draws a timeline from December to March on a whiteboard, while the walnut mascot places a flag on March 2.",
+        "title": "신고기한",
+        "accent": "blue",
+        "lines": [
+          "원칙: 월말+2개월",
+          "토허구역 예외",
+          "**12월 양도 3.2까지**"
+        ]
+      },
+      {
+        "design": "split comparison card with December 2026 on the left and January 2027 on the right, yellow highlight bar at bottom",
+        "scene": "The walnut mascot moves a house sticker from a 2026 calendar to a 2027 calendar, while the accountant holds a calculator.",
+        "title": "연도 차이",
+        "accent": "green",
+        "lines": [
+          "12월 양도=2026",
+          "1월 양도=2027",
+          "**10년·30억 요건**"
+        ]
+      },
+      {
+        "design": "checklist card with green check icons and a yellow final action box",
+        "scene": "The accountant and walnut mascot review a checklist beside a small house model, calculator, and calendar.",
+        "title": "최종 체크",
+        "accent": "green",
+        "lines": [
+          "잔금일·등기일",
+          "공제확대 요건",
+          "**계약 전 체크!**"
+        ]
+      }
+    ],
+    "post": {
+      "hook": "잔금일이 세금 가릅니다 🏠",
+      "summary": "연말 매매는 양도일 판단이 세금의 출발점입니다.",
+      "points": [
+        "잔금일이 양도일 1순위",
+        "12월 양도 2027.3.2",
+        "2027 10년거주 1주택 공제↑"
+      ],
+      "closing": "연말 잔금 일정이 헷갈리면 편하게 문의하세요"
+    },
+    "hashtags": [
+      "#세금",
+      "#양도소득세",
+      "#부동산양도",
+      "#잔금일",
+      "#양도세신고",
+      "#1세대1주택",
+      "#호두세무회계"
+    ],
+    "sources": [
+      {
+        "name": "국가법령정보센터 소득세법 제98조",
+        "url": "https://www.law.go.kr/법령/소득세법/제98조"
+      },
+      {
+        "name": "국가법령정보센터 소득세법 시행령 제162조",
+        "url": "https://www.law.go.kr/법령/소득세법시행령/제162조"
+      },
+      {
+        "name": "국가법령정보센터 소득세법 제105조",
+        "url": "https://www.law.go.kr/법령/소득세법/제105조"
+      },
+      {
+        "name": "국가법령정보센터 국세기본법 제5조",
+        "url": "https://www.law.go.kr/법령/국세기본법/제5조"
+      },
+      {
+        "name": "국가법령정보센터 개정 소득세법 법률 제22151호",
+        "url": "https://www.law.go.kr/법령/소득세법/(22151,20261222)"
+      },
+      {
+        "name": "국가법령정보센터 개정 소득세법 제103조",
+        "url": "https://www.law.go.kr/법령/소득세법/(22151,20261222)/제103조"
+      },
+      {
+        "name": "국가법령정보센터 개정 소득세법 제104조",
+        "url": "https://www.law.go.kr/법령/소득세법/(22151,20261222)/제104조"
+      }
+    ],
+    "caution": "10년거주 공제확대는 27년 양도분부터, 중과완화는 26.5.10. 이후 양도분도 27년 신고 시 적용돼요.",
+    "facts": [
+      "소득세법 제98조에 따라 원칙적으로 대금을 청산한 날이 취득·양도시기입니다.",
+      "대금청산일이 분명하지 않거나 대금청산 전에 등기한 경우 등은 소득세법 시행령 제162조 제1항 각 호에 따라 등기접수일 등으로 봅니다.",
+      "대금청산 전에 소유권이전등기 등을 한 경우 등기부 등에 기재된 등기접수일을 취득·양도시기로 봅니다(소득세법 시행령 제162조 제1항).",
+      "토지·건물 양도소득 예정신고는 양도일이 속하는 달의 말일부터 2개월 이내에 해야 합니다(소득세법 제105조 제1항 제1호).",
+      "토지거래허가구역에서 허가 전에 대금을 청산한 경우 예정신고 기한은 허가일이 속하는 달의 말일부터 2개월입니다(소득세법 제105조 제1항 제1호 단서).",
+      "2026년 12월 양도분의 예정신고 법정기한은 2027년 2월 말이나, 2027년 2월 28일이 일요일이고 3월 1일이 공휴일이므로 국세기본법 제5조에 따라 2027년 3월 2일까지입니다.",
+      "양도소득 기본공제는 원칙적으로 해당 과세기간의 양도소득금액에서 연 250만원을 공제하되, 미등기양도자산은 제외됩니다(소득세법 제103조).",
+      "2027년 1월 1일 이후 양도분부터 10년 이상 거주·양도가액 30억원 이하 1세대 1주택은 기본공제가 연 2,500만원입니다(개정 소득세법 법률 제22151호 제103조 제1항 단서).",
+      "2027년 확대 기본공제 중 250만원 초과분은 해당 1세대 1주택 양도소득금액에서만 공제하며, 특수관계인에게 양도하는 경우는 제외됩니다(개정 소득세법 법률 제22151호 제103조 제1항 단서).",
+      "양도가액 12억원 이하 1세대 1주택 비과세 주택은 기본공제 확대의 실익이 작고, 주로 12억원 초과~30억원 이하 고가주택에 의미가 있습니다.",
+      "조정대상지역 다주택 중과는 2027~2028년 양도분에 한시 완화되며, 2년 이상 보유 등 요건을 확인해야 합니다(개정 소득세법 법률 제22151호 제104조 및 부칙).",
+      "2026년 5월 10일 이후 양도분으로 중과가 적용된 주택도 2027년 1월 1일 이후 예정·확정신고를 하면 2027년 완화 가산세율을 적용받습니다(개정 소득세법 법률 제22151호 부칙 경과조치).",
+      "2027년 완화 가산세율은 조정대상지역 2주택의 경우 기본세율에 5%p, 3주택 이상은 기본세율에 10%p를 더하는 방식입니다(개정 소득세법 법률 제22151호 제104조 및 부칙 경과조치)."
+    ],
+    "review_rounds": 4
+  }
+}
