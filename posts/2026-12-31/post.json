@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-31",
+  "prefix": "HODU_261231",
+  "topic": "자녀 주택자금 출처",
+  "images": [
+    "HODU_261231_01.jpg",
+    "HODU_261231_02.jpg",
+    "HODU_261231_03.jpg",
+    "HODU_261231_04.jpg",
+    "HODU_261231_05.jpg",
+    "HODU_261231_06.jpg"
+  ],
+  "instagram_caption": "자녀 집값 보태나요? 🏠\n\n자녀 주택자금은 출처 증빙이 핵심입니다.\n\n✔️ 미입증액 취득가20%·2억중 적은값 미만\n✔️ 혼인·출산 1억 추가공제\n✔️ 무이자 약2.17억↑ 과세검토\n\n공제 이내라도 증빙까지 챙기세요.\n\n※ 기준 미만도 실제 증여면 과세되며, 신고기한은 증여월 말일부터 3개월입니다.\n\n📞 상담 문의: 02-6011-3633\n💬 카카오톡: 호두 세무회계\n📍 강남역 6번 출구\n🔗 홈페이지·블로그는 프로필 링크에서\n\n#세금 #증여세 #자금출처 #주택취득 #부동산세금 #차용증 #세무상담",
+  "threads_text": "자녀 집값 보태나요? 🏠\n\n✔️ 미입증액 취득가20%·2억중 적은값 미만\n✔️ 혼인·출산 1억 추가공제\n✔️ 무이자 약2.17억↑ 과세검토\n\n공제 이내라도 증빙까지 챙기세요.\n\n※ 기준 미만도 실제 증여면 과세되며, 신고기한은 증여월 말일부터 3개월입니다.\n\n📞 상담 문의: 02-6011-3633\n💬 카카오톡: 호두 세무회계\n📍 강남역 6번 출구\n🔗 https://hodutax.co.kr/\n📝 https://blog.naver.com/hotax33",
+  "fallback_cards": [],
+  "script": {
+    "topic": "자녀 주택자금 출처",
+    "title": "자녀 집값 보태줄 때 자금출처 체크",
+    "panels": [
+      {
+        "design": "cover layout with a large blue question bubble and small house icons around it",
+        "scene": "The walnut mascot holds a house contract and looks surprised, while the tax accountant points to a money trail diagram on a clipboard.",
+        "title": "집값 보태도?",
+        "accent": "blue",
+        "lines": [
+          "자녀 집 살 때",
+          "부모가 보태면",
+          "**증여일 수 있어요**"
+        ]
+      },
+      {
+        "design": "three-step flow chart with green arrows: income, loan, deposit",
+        "scene": "The accountant arranges three labeled folders for salary, bank loan, and lease deposit; the walnut mascot stamps each folder with a check mark.",
+        "title": "출처부터",
+        "accent": "green",
+        "lines": [
+          "급여·대출금",
+          "전세보증금",
+          "처분대금 등",
+          "**증빙이 핵심**"
+        ]
+      },
+      {
+        "design": "blue calculator card with two big number pills and a comparison symbol",
+        "scene": "The walnut mascot presses a calculator showing 20%, and the accountant holds a sign reading 2억원 with a careful expression.",
+        "title": "부족액 기준",
+        "accent": "blue",
+        "lines": [
+          "미입증 금액이",
+          "취득가20%·2억 중",
+          "적은 금액 미만이면",
+          "**추정 제외**"
+        ]
+      },
+      {
+        "design": "two-column table with green label pills on the left and yellow value pills on the right",
+        "scene": "The accountant explains a family tree chart; the walnut mascot highlights both parent icons and the child icon with a yellow marker.",
+        "title": "공제 한도",
+        "accent": "green",
+        "lines": [
+          "성년 5천만원",
+          "부모 합산 10년",
+          "혼인·출산 1억",
+          "**요건 맞아야 추가**"
+        ]
+      },
+      {
+        "design": "red warning box with a loan agreement illustration and small receipt icons",
+        "scene": "The walnut mascot holds a promissory note while the accountant checks bank transfer receipts and an interest schedule.",
+        "title": "차용증 주의",
+        "accent": "red",
+        "lines": [
+          "차용증만으론",
+          "인정 어려워요",
+          "이자·상환 기록",
+          "**실제 지급 필요**"
+        ]
+      },
+      {
+        "design": "checklist layout with three green check icons and one yellow highlighted final action bar",
+        "scene": "The accountant and walnut mascot stand beside a year-end calendar marked Dec 31 and Mar 31, giving a thumbs-up.",
+        "title": "마지막 체크",
+        "accent": "green",
+        "lines": [
+          "12월 증여분",
+          "2027.3.31까지",
+          "신고 여부 확인",
+          "**증빙도 보관**"
+        ]
+      }
+    ],
+    "post": {
+      "hook": "자녀 집값 보태나요? 🏠",
+      "summary": "자녀 주택자금은 출처 증빙이 핵심입니다.",
+      "points": [
+        "미입증액 취득가20%·2억중 적은값 미만",
+        "혼인·출산 1억 추가공제",
+        "무이자 약2.17억↑ 과세검토"
+      ],
+      "closing": "공제 이내라도 증빙까지 챙기세요."
+    },
+    "hashtags": [
+      "#세금",
+      "#증여세",
+      "#자금출처",
+      "#주택취득",
+      "#부동산세금",
+      "#차용증",
+      "#세무상담"
+    ],
+    "sources": [
+      {
+        "name": "상속세 및 증여세법 제45조",
+        "url": "https://www.law.go.kr/법령/상속세및증여세법/제45조"
+      },
+      {
+        "name": "상속세 및 증여세법 시행령 제34조",
+        "url": "https://www.law.go.kr/법령/상속세및증여세법시행령/제34조"
+      },
+      {
+        "name": "상속세 및 증여세법 제53조",
+        "url": "https://www.law.go.kr/법령/상속세및증여세법/제53조"
+      },
+      {
+        "name": "상속세 및 증여세법 제53조의2",
+        "url": "https://www.law.go.kr/법령/상속세및증여세법/제53조의2"
+      },
+      {
+        "name": "상속세 및 증여세법 제68조",
+        "url": "https://www.law.go.kr/법령/상속세및증여세법/제68조"
+      },
+      {
+        "name": "상속세 및 증여세법 제41조의4",
+        "url": "https://www.law.go.kr/법령/상속세및증여세법/제41조의4"
+      },
+      {
+        "name": "상속세 및 증여세법 시행령 제31조의4",
+        "url": "https://www.law.go.kr/법령/상속세및증여세법시행령/제31조의4"
+      },
+      {
+        "name": "상속세 및 증여세법 시행규칙 제10조의5",
+        "url": "https://www.law.go.kr/법령/상속세및증여세법시행규칙/제10조의5"
+      },
+      {
+        "name": "법인세법 시행규칙 제43조",
+        "url": "https://www.law.go.kr/법령/법인세법시행규칙/제43조"
+      },
+      {
+        "name": "국세청 증여세 개요",
+        "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2338&cntntsId=7726"
+      },
+      {
+        "name": "국세청 증여세 신고기한 안내",
+        "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2338&cntntsId=7730"
+      }
+    ],
+    "caution": "기준 미만도 실제 증여면 과세되며, 신고기한은 증여월 말일부터 3개월입니다.",
+    "facts": [
+      "재산 취득자의 직업·소득·재산 상태 등으로 자력 취득이 어렵다고 인정되면 취득자금을 증여받은 것으로 추정할 수 있음: 상속세 및 증여세법 제45조.",
+      "자금출처로 입증되는 금액에는 신고·과세된 소득, 상속·수증재산, 재산 처분대금, 채무부담액 등이 포함됨: 상속세 및 증여세법 시행령 제34조.",
+      "입증되지 않은 금액이 취득재산가액의 20% 상당액과 2억원 중 적은 금액에 미달하면 증여추정 규정 적용에서 제외됨: 상속세 및 증여세법 시행령 제34조 제1항.",
+      "국세청은 재산취득자금 등의 증여추정 배제기준을 연령·재산종류별로 두어 자금출처 소명 실무에 활용함: 상속세 및 증여세 사무처리규정.",
+      "거주자가 직계존속에게 증여받을 때 증여재산공제는 성년 5천만원, 미성년 2천만원이며 수증자 기준 직계존속 전체를 10년간 합산해 적용함: 상속세 및 증여세법 제53조.",
+      "혼인신고일 전후 또는 자녀 출생일·입양신고일 이후 법정 기간 내 직계존속 증여는 요건 충족 시 1억원 한도로 혼인·출산 증여재산공제를 적용할 수 있음: 상속세 및 증여세법 제53조의2.",
+      "증여세 신고기한은 증여받은 날이 속하는 달의 말일부터 3개월 이내임: 상속세 및 증여세법 제68조 및 국세청 증여세 신고기한 안내.",
+      "2026년 12월 증여분은 증여받은 날이 속하는 달의 말일인 2026년 12월 31일부터 3개월 이내인 2027년 3월 31일까지 신고해야 함: 상속세 및 증여세법 제68조.",
+      "금전을 무상 또는 저리로 빌려 얻은 이익이 1천만원 이상이면 증여재산가액으로 과세될 수 있음: 상속세 및 증여세법 제41조의4 및 시행령 제31조의4.",
+      "금전 무상·저리 대출 이익 계산에 쓰는 적정이자율은 재정경제부령인 상속세 및 증여세법 시행규칙 제10조의5와 법인세법 시행규칙 제43조제2항에 따른 현행 연 4.6%임.",
+      "무이자 대여라면 연 4.6% 기준 원금 약 2억1,700만원부터 연간 이익이 1천만원에 가까워져 증여세 검토가 필요함: 상속세 및 증여세법 제41조의4, 시행령 제31조의4, 시행규칙 제10조의5 및 법인세법 시행규칙 제43조제2항.",
+      "가족 간 대여로 보려면 차용증뿐 아니라 실제 이자 지급, 원금 상환, 금융거래 기록 등 객관적 증빙이 중요함: 국세청 증여세 안내 및 증여세 실무상 자금출처 확인 기준."
+    ],
+    "review_rounds": 4
+  }
+}
